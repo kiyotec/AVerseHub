@@ -176,6 +176,21 @@
       "title": "Veyora Playtest"
     }
   },
+  "4250370": {
+    "uploaded": 1795910400000,
+    "commit": "150a2cba2b2070caffed63889d7577f0cfadc282",
+    "change": {
+      "at": "2026-11-30T13:32:09Z",
+      "action": "Thêm mới",
+      "fileCounts": {
+        "A": 6,
+        "M": 0,
+        "D": 0
+      },
+      "commit": "150a2cba2b2070caffed63889d7577f0cfadc282",
+      "title": "Sol Protocol"
+    }
+  },
   "4294670": {
     "uploaded": 1794614400000,
     "commit": "4c81e0bc63c26d35aa9d29981bed01194410c388",
@@ -266,6 +281,21 @@
       "title": "First Fantasy Hentai Studio Demo"
     }
   },
+  "4748140": {
+    "uploaded": 1795996800000,
+    "commit": "7c14042c1398e92db6af19f227947f2bfcbbdfe7",
+    "change": {
+      "at": "2026-11-30T13:32:00Z",
+      "action": "Thêm mới",
+      "fileCounts": {
+        "A": 4,
+        "M": 0,
+        "D": 0
+      },
+      "commit": "7c14042c1398e92db6af19f227947f2bfcbbdfe7",
+      "title": "MatchMaker95 - A Programming Simulator"
+    }
+  },
   "4767350": {
     "uploaded": 1794700800000,
     "commit": "80e6f43be0a353666c226d645a0c1a49d3f7a84e",
@@ -281,6 +311,21 @@
       "title": "Precious Feather Playtest"
     }
   },
+  "4823250": {
+    "uploaded": 1795737600000,
+    "commit": "338df9f22817ce4a46013b1e0c8313a97b3441d0",
+    "change": {
+      "at": "2026-11-30T13:32:18Z",
+      "action": "Thêm mới",
+      "fileCounts": {
+        "A": 5,
+        "M": 0,
+        "D": 0
+      },
+      "commit": "338df9f22817ce4a46013b1e0c8313a97b3441d0",
+      "title": "Incremental Pain Profit"
+    }
+  },
   "4853080": {
     "uploaded": 1794787200000,
     "commit": "0b89665fd04c0c446ab8ea4eae8fab18f96e3129",
@@ -294,6 +339,21 @@
       },
       "commit": "0b89665fd04c0c446ab8ea4eae8fab18f96e3129",
       "title": "FolcDark Harvest Them Playtest"
+    }
+  },
+  "4954970": {
+    "uploaded": 1795824000000,
+    "commit": "58a0dcc880cbb22c82289510629219e1b4f6fc5f",
+    "change": {
+      "at": "2026-11-30T13:32:14Z",
+      "action": "Thêm mới",
+      "fileCounts": {
+        "A": 6,
+        "M": 0,
+        "D": 0
+      },
+      "commit": "58a0dcc880cbb22c82289510629219e1b4f6fc5f",
+      "title": "No Body No Problem!"
     }
   },
   "4959760": {
@@ -384,6 +444,21 @@
       },
       "commit": "f0f3c0d02612322024f7249e8ae986ccc9da752d",
       "title": "QUTAS67 - Qubic Ultimate Tap Adventure Simulator 2067"
+    }
+  },
+  "5103030": {
+    "uploaded": 1795996800000,
+    "commit": "9060875558e0d7626bb3b4aa01ac35b52dc71c35",
+    "change": {
+      "at": "2026-11-30T13:32:05Z",
+      "action": "Thêm mới",
+      "fileCounts": {
+        "A": 4,
+        "M": 0,
+        "D": 0
+      },
+      "commit": "9060875558e0d7626bb3b4aa01ac35b52dc71c35",
+      "title": "a sproutingale"
     }
   },
   "5230710": {
