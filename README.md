@@ -6,6 +6,11 @@
 
 | Giờ Việt Nam | AppID | Tên game | Thao tác | File thay đổi |
 | --- | --- | --- | --- | --- |
+| 2026-12-03 09:08 | [5073100](https://github.com/kiyotec/AVerseHub/tree/5073100) | Cyber Classics Collection | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/db687d08af9fdb79638763a599ee6f0ebdd3d57d) |
+| 2026-12-03 09:08 | [5268260](https://github.com/kiyotec/AVerseHub/tree/5268260) | Cheeseonomics Deluxe | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/0dcc92c160e7b44ff2b3172e7b4c6959f9ceed40) |
+| 2026-12-03 09:08 | [5303460](https://github.com/kiyotec/AVerseHub/tree/5303460) | Enamelist: Tidy Up the Pin Collection | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/3db0cf290a28442d846a6bee31f4233a4d430107) |
+| 2026-12-03 09:08 | [5490700](https://github.com/kiyotec/AVerseHub/tree/5490700) | Her Private Collection: Hentai Merge | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/5f14b650657043c25480d7b82e0ef2cd26e360e0) |
+| 2026-12-03 09:08 | [5381720](https://github.com/kiyotec/AVerseHub/tree/5381720) | Artillery Deluxe | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/41a5c48ff09114839a4f2dc9956a22490af22ba6) |
 | 2026-12-02 03:58 | [5443800](https://github.com/kiyotec/AVerseHub/tree/5443800) | T.S.K Commander | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/f96bab5dc410f909f647cda08a261ce7e51296dd) |
 | 2026-12-02 03:58 | [420380](https://github.com/kiyotec/AVerseHub/tree/420380) | The Strike | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/0c7046770cec51d3d846a30f4537bf238528f3f0) |
 | 2026-12-02 03:58 | [3601810](https://github.com/kiyotec/AVerseHub/tree/3601810) | Clear the Snow | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/75b2153f454789a1479c54dc7e05873149710188) |
@@ -16,10 +21,5 @@
 | 2026-11-30 20:32 | [4250370](https://github.com/kiyotec/AVerseHub/tree/4250370) | Sol Protocol | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/150a2cba2b2070caffed63889d7577f0cfadc282) |
 | 2026-11-30 20:32 | [5103030](https://github.com/kiyotec/AVerseHub/tree/5103030) | a sproutingale | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/9060875558e0d7626bb3b4aa01ac35b52dc71c35) |
 | 2026-11-30 20:32 | [4748140](https://github.com/kiyotec/AVerseHub/tree/4748140) | MatchMaker95 - A Programming Simulator | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/7c14042c1398e92db6af19f227947f2bfcbbdfe7) |
-| 2026-11-20 18:32 | [5351970](https://github.com/kiyotec/AVerseHub/tree/5351970) | Delivery Simulator: Pangyo Station Demo | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/342d35a8f3a893081dde0c0a547020cea826059c) |
-| 2026-11-20 18:31 | [4612370](https://github.com/kiyotec/AVerseHub/tree/4612370) | First Fantasy Hentai Studio Demo | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/63a61b78045a6d3ee9d447772d1c40d6ac58d5e7) |
-| 2026-11-20 18:31 | [5409960](https://github.com/kiyotec/AVerseHub/tree/5409960) | Haul Yeah! Demo | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/1a4bb46e6fde2c3ee873f7a313eca4e25a9bc8d1) |
-| 2026-11-20 18:31 | [1853930](https://github.com/kiyotec/AVerseHub/tree/1853930) | — | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/fa50e0899a411ca9c6625891cc9d47ff51e203d2) |
-| 2026-11-20 18:31 | [4962020](https://github.com/kiyotec/AVerseHub/tree/4962020) | No Body No Problem! Playtest | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/f49d19421668e3ad7a175917e4256466ab9bd68f) |
 
 <!-- hubcap-updates:end -->
