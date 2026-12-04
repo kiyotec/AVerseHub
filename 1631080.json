@@ -1,27 +1,11 @@
 {
-    "appid": 1631080,
-    "name": "HoneySelect2Libido DX",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-23 04:10:12",
-    "change_number": 30198466,
-    "depot": {
-        "1631081": {
-            "manifests": {
-                "public": {
-                    "gid": "8912587589440368098",
-                    "size": "23847008526",
-                    "download": "10234158896"
-                }
-            },
-            "decryptionkey": "01c82c96527d7e375cfdbfea412814279f1d24510b9e34e863c0ec1225da59f7"
-        },
-        "branches": {
-            "public": {
-                "buildid": "8776380",
-                "timeupdated": "1653027682"
-            }
+  "depot": {
+    "1631081": {
+      "manifests": {
+        "public": {
+          "gid": "8912587589440368098"
         }
+      }
     }
+  }
 }
