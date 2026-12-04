@@ -128,7 +128,7 @@ async function main() {
   if (usage.day !== providerDay()) usage = { day: providerDay(), attempts: 0, blocked: false };
   let downloaded = 0;
   index.sourceStatus = 'available';
-  const due = dueQueue(queue);
+  const due = dueQueue(queue).filter(([id]) => !requested || id === requested);
   // Check changed public branches before spending any of the personal API quota.
   due.sort((a, b) => Number(b[1].priority) - Number(a[1].priority) || Number(!!upstream.get(b[0]) && upstream.get(b[0]) !== refs.get(b[0])) - Number(!!upstream.get(a[0]) && upstream.get(a[0]) !== refs.get(a[0])));
   const deadline = Date.now() + 45 * 60_000;
