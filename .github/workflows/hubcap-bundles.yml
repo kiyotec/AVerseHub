@@ -26,6 +26,7 @@ jobs:
         with:
           sparse-checkout: catalog
       - run: npm ci --prefix catalog --ignore-scripts --no-audit --no-fund
+      - run: node catalog/patch-steam-user.mjs
       - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/discord/worker.test.mjs
       - name: Sync Lua and manifests
         id: bundles

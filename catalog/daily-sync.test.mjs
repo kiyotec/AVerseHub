@@ -1,6 +1,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { steamBuild, matchesDepots, enqueue, dueQueue } from './daily-sync.mjs';
+import { patchNullBuffers } from './patch-steam-user.mjs';
+test('Anonymous app without a PICS buffer does not crash the scanner', () => {
+  const line = "let appInfoVdf = app.buffer.toString('utf8');";
+  const patched = patchNullBuffers(line + '\n' + line);
+  assert.equal(patchNullBuffers(patched), patched);
+  const result = new Function('app', patched.split('\n')[0] + '; return appInfoVdf;')({ buffer: null });
+  assert.equal(result, '"appinfo" {}');
+  assert.throws(() => patchNullBuffers('changed upstream parser'));
+});
 test('Steam build selects public Windows depots and preserves 64-bit GIDs as text', () => {
   const build = steamBuild({ depots: { branches: { public: { buildid: '27117046', timeupdated: 123 } },
     1: { manifests: { public: { gid: '18446744073709551615' } } },
