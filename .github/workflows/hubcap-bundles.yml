@@ -20,12 +20,13 @@ jobs:
   sync:
     if: github.repository == 'kiyotec/AVerseHub' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
           sparse-checkout: catalog
-      - run: node --test catalog/bundles.test.mjs catalog/discord/worker.test.mjs
+      - run: npm ci --prefix catalog --ignore-scripts --no-audit --no-fund
+      - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/discord/worker.test.mjs
       - name: Sync Lua and manifests
         id: bundles
         env:
@@ -36,21 +37,25 @@ jobs:
         run: |
           if [ -n "$HUBCAP_API_KEY" ]; then
             if [ -n "$APP_ID" ]; then
-              node catalog/sync-bundles.mjs "$APP_ID"
+              node catalog/daily-sync.mjs "$APP_ID"
             else
-              node catalog/sync-bundles.mjs
+              node catalog/daily-sync.mjs
             fi
           elif [ "$TRIGGER" = workflow_dispatch ]; then
             echo '::error::Set HUBCAP_API_KEY in AVerseHub Actions secrets.'
             exit 1
           else
-            echo '::notice::Set HUBCAP_API_KEY to enable scheduled bundle sync.'
+            echo '::error::Missing HUBCAP_API_KEY; daily sync did not run.'
+            exit 1
           fi
       - name: Save synced revisions
         if: ${{ !cancelled() && (steps.bundles.outcome == 'success' || steps.bundles.outcome == 'failure') }}
         run: |
           if [ ! -f catalog/hubcap-revisions.json ]; then exit 0; fi
           git add catalog/hubcap-revisions.json README.md
+          for file in catalog/steam-builds.json catalog/update-queue.json catalog/game-updates.json; do
+            if [ -f "$file" ]; then git add "$file"; fi
+          done
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Record AVerseHub bundle updates"
           git push origin HEAD:main

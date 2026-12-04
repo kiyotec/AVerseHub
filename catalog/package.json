@@ -1,0 +1,6 @@
+{
+  "name": "aversehub-daily-sync",
+  "private": true,
+  "type": "module",
+  "dependencies": { "steam-user": "5.3.0" }
+}
