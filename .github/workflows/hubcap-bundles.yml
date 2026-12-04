@@ -11,8 +11,12 @@ on:
         description: Check Steam versions without spending Hubcap download quota
         type: boolean
         default: false
+      public_only:
+        description: Use the public source only without any Hubcap downloads
+        type: boolean
+        default: false
   schedule:
-    - cron: '17 3 * * *'
+    - cron: '17 5 * * *'
 
 permissions:
   contents: write
@@ -31,37 +35,37 @@ jobs:
           sparse-checkout: catalog
       - run: npm ci --prefix catalog --ignore-scripts --no-audit --no-fund
       - run: node catalog/patch-steam-user.mjs
-      - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/discord/worker.test.mjs
+      - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/public-bundle.test.mjs catalog/discord/worker.test.mjs
       - name: Sync Lua and manifests
         id: bundles
         env:
           HUBCAP_API_KEY: ${{ secrets.HUBCAP_API_KEY }}
           HUBCAP_SYNC_LIMIT: ${{ vars.HUBCAP_SYNC_LIMIT }}
+          HUBCAP_DAILY_LIMIT: ${{ inputs.public_only && '0' || vars.HUBCAP_DAILY_LIMIT }}
           APP_ID: ${{ inputs.app_id }}
           TRIGGER: ${{ github.event_name }}
           SYNC_CHECK_ONLY: ${{ inputs.check_only }}
         run: |
-          if [ -n "$HUBCAP_API_KEY" ]; then
-            if [ -n "$APP_ID" ]; then
-              node catalog/daily-sync.mjs "$APP_ID"
-            else
-              node catalog/daily-sync.mjs
-            fi
-          elif [ "$TRIGGER" = workflow_dispatch ]; then
-            echo '::error::Set HUBCAP_API_KEY in AVerseHub Actions secrets.'
-            exit 1
+          if [ -n "$APP_ID" ]; then
+            node catalog/daily-sync.mjs "$APP_ID"
           else
-            echo '::error::Missing HUBCAP_API_KEY; daily sync did not run.'
-            exit 1
+            node catalog/daily-sync.mjs
           fi
       - name: Save synced revisions
         if: ${{ !cancelled() && (steps.bundles.outcome == 'success' || steps.bundles.outcome == 'failure') }}
         run: |
           if [ ! -f catalog/hubcap-revisions.json ]; then exit 0; fi
           git add catalog/hubcap-revisions.json README.md
-          for file in catalog/steam-builds.json catalog/update-queue.json catalog/game-updates.json; do
+          for file in catalog/steam-builds.json catalog/update-queue.json catalog/game-updates.json catalog/hubcap-usage.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done
           if git diff --cached --quiet; then exit 0; fi
           git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -m "Record AVerseHub bundle updates"
-          git push origin HEAD:main
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+            sleep 2
+          done
+          exit 1

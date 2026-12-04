@@ -8,6 +8,7 @@ import { createHash } from 'node:crypto';
 import { validAppId, fetchBundle } from './fetch-bundle.mjs';
 import { publish } from './sync-bundles.mjs';
 import { describeChange, refreshReadme } from './bundle-report.mjs';
+import { publicSource, readPublicMapping, fetchPublicBundle, providerDay, canDownloadHubcap } from './public-bundle.mjs';
 
 const directory = fileURLToPath(new URL('.', import.meta.url));
 const { HUBCAP_API_KEY, ...gitEnv } = process.env;
@@ -75,14 +76,17 @@ async function productInfo(client, ids) {
 async function main() {
   const requested = process.argv[2];
   if (process.argv.length > 3 || requested && !validAppId(requested)) throw new Error('Invalid AppID');
-  if (!HUBCAP_API_KEY?.trim()) throw new Error('Set HUBCAP_API_KEY; daily synchronization cannot run without it');
+  if (!HUBCAP_API_KEY?.trim()) console.warn('Hubcap key is missing; public-source checks remain enabled.');
   const refs = new Map(git(['ls-remote', '--heads', 'origin']).split('\n').flatMap(line => {
+    const m = /^([0-9a-f]{40})\s+refs\/heads\/([0-9]+)$/.exec(line); return m ? [[m[2], m[1]]] : [];
+  }));
+  const upstream = new Map(git(['ls-remote', '--heads', `https://github.com/${publicSource}.git`]).split('\n').flatMap(line => {
     const m = /^([0-9a-f]{40})\s+refs\/heads\/([0-9]+)$/.exec(line); return m ? [[m[2], m[1]]] : [];
   }));
   const revisions = load('hubcap-revisions.json', {}), builds = load('steam-builds.json', {}), queue = load('update-queue.json', {});
   const index = load('game-updates.json', { schema: 1, checkedAt: null, games: {} });
   const priority = new Set([...Object.keys(revisions), ...load('watched-apps.json', ['619880', '3527290']).map(String), ...(requested ? [requested] : [])]);
-  const ids = requested ? [requested] : [...new Set([...priority, ...refs.keys()])];
+  const ids = requested ? [requested] : [...new Set([...priority, ...refs.keys(), ...upstream.keys()])];
   let scanned = 0, unavailable = 0, failed = 0;
   const client = await connection();
   try {
@@ -92,7 +96,8 @@ async function main() {
         const next = steamBuild(apps[id]?.appinfo);
         if (!next) { unavailable++; continue; }
         const previous = builds[id];
-        if (requested || !previous || previous.fingerprint !== next.fingerprint || index.games[id]?.state === 'waitingSource')
+        if (requested || !previous || previous.fingerprint !== next.fingerprint || index.games[id]?.state === 'waitingSource' ||
+            upstream.get(id) && upstream.get(id) !== refs.get(id) && revisions[id]?.upstreamCommit !== upstream.get(id))
           enqueue(queue, id, next, priority.has(id) || !!previous && previous.fingerprint !== next.fingerprint);
         builds[id] = { ...next, checkedAt: new Date().toISOString() }; scanned++;
         const known = index.games[id];
@@ -117,12 +122,45 @@ async function main() {
   }
   const limit = Number(process.env.HUBCAP_SYNC_LIMIT || 1000);
   if (!Number.isInteger(limit) || limit < 1 || limit > 5000) throw new Error('HUBCAP_SYNC_LIMIT must be 1–5000');
+  const dailyLimit = Number(process.env.HUBCAP_DAILY_LIMIT || 25);
+  if (!Number.isInteger(dailyLimit) || dailyLimit < 0 || dailyLimit > 5000) throw new Error('Invalid Hubcap daily budget');
+  let usage = load('hubcap-usage.json', {});
+  if (usage.day !== providerDay()) usage = { day: providerDay(), attempts: 0, blocked: false };
   let downloaded = 0;
   index.sourceStatus = 'available';
-  for (const [id, item] of dueQueue(queue).slice(0, limit)) {
+  const due = dueQueue(queue);
+  // Check changed public branches before spending any of the personal API quota.
+  due.sort((a, b) => Number(b[1].priority) - Number(a[1].priority) || Number(!!upstream.get(b[0]) && upstream.get(b[0]) !== refs.get(b[0])) - Number(!!upstream.get(a[0]) && upstream.get(a[0]) !== refs.get(a[0])));
+  const deadline = Date.now() + 45 * 60_000;
+  for (const [id, item] of due.slice(0, limit)) {
+    if (Date.now() > deadline) { console.log('Run time budget reached; unfinished queue retained.'); break; }
+    if (!requested && index.games[id]?.revision === refs.get(id) && matchesDepots(index.games[id].depots, builds[id])) {
+      delete queue[id]; continue;
+    }
     const temp = mkdtempSync(join(tmpdir(), 'aversehub-daily-'));
     try {
-      const archive = await fetchBundle(id, temp, HUBCAP_API_KEY.trim()); downloaded++;
+      let archive, source = 'hubcap';
+      const publicCommit = upstream.get(id);
+      if (publicCommit && !matchesDepots(index.games[id]?.depots ?? {}, builds[id])) {
+        try {
+          const mapping = await readPublicMapping(id, publicCommit);
+          if (matchesDepots(mapping, builds[id])) {
+            const raw = await fetchPublicBundle(id, publicCommit, temp);
+            archive = join(temp, 'public-flat.zip');
+            execFileSync(process.env.PYTHON || 'python', [join(directory, 'normalize-public.py'), raw, archive, id], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
+            source = 'whoziao';
+          } else console.log(`AppID ${id}: public source is behind Steam; preserving current branch`);
+        } catch (error) { console.warn(`AppID ${id}: public source unavailable or invalid: ${error.message}`); }
+      }
+      if (!archive) {
+        if (!HUBCAP_API_KEY?.trim() || !canDownloadHubcap(usage, dailyLimit)) {
+          index.sourceStatus = HUBCAP_API_KEY?.trim() ? 'rateLimited' : 'authenticationRequired';
+          console.log(`AppID ${id}: public source has no verified update; Hubcap budget exhausted, retained in queue`);
+          continue;
+        }
+        usage.attempts++; save('hubcap-usage.json', usage);
+        archive = await fetchBundle(id, temp, HUBCAP_API_KEY.trim()); downloaded++;
+      }
       const files = join(temp, 'files');
       execFileSync(process.env.PYTHON || 'python', [join(directory, 'validate-bundle.py'), archive, id, files], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
       const mapping = JSON.parse(readFileSync(join(files, id + '.json'), 'utf8')).depot;
@@ -130,7 +168,7 @@ async function main() {
       const commit = publish(id, refs.get(id), files, join(temp, 'index'));
       const change = describeChange(id, refs.get(id), commit, git);
       if (change) change.title = revisions[id]?.change?.title;
-      revisions[id] = { ...revisions[id], commit, checkedAt: new Date().toISOString(), ...(change && { change }) };
+      revisions[id] = { ...revisions[id], commit, source, ...(publicCommit && { upstreamCommit: publicCommit }), checkedAt: new Date().toISOString(), ...(change && { change }) };
       refs.set(id, commit);
       const ready = matchesDepots(depots, builds[id]);
       index.games[id] = { revision: commit, state: ready ? 'ready' : 'waitingSource', depots,
@@ -145,7 +183,8 @@ async function main() {
         index.sourceStatus = error.status === 429 ? 'rateLimited' : 'authenticationRequired';
         index.sourceCheckedAt = new Date().toISOString();
         save('game-updates.json', index);
-        console.error('Authentication or quota blocked; remaining queue retained.'); break;
+        usage.blocked = true; save('hubcap-usage.json', usage);
+        console.error('Hubcap blocked; remaining queue retained. Public-source processing continues.');
       }
     } finally {
       rmSync(temp, { recursive: true, force: true });
