@@ -6,6 +6,7 @@
 
 | Giờ Việt Nam | AppID | Tên game | Thao tác | File thay đổi |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 19:09 | [5178240](https://github.com/kiyotec/AVerseHub/tree/5178240) | Just Weeding | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/47a27c31d63c7c95d0b384ecdb6970ef0cfd403c) |
 | 2026-12-04 19:09 | [2526310](https://github.com/kiyotec/AVerseHub/tree/2526310) | — | Cập nhật | [4 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/733a9ff55bf7d7b647e4bceaeaf6a4578336ce34) |
 | 2026-12-04 19:09 | [2456350](https://github.com/kiyotec/AVerseHub/tree/2456350) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/a41c32e8eb8d8e7abd048e10a9a25e857f800ed4) |
 | 2026-12-04 19:09 | [2396990](https://github.com/kiyotec/AVerseHub/tree/2396990) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/346e46f9a263401126502d3b6a87d5a432eb2678) |
@@ -20,6 +21,5 @@
 | 2026-12-04 11:12 | [4514420](https://github.com/kiyotec/AVerseHub/tree/4514420) | NODE: PROTOCOL | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/d101143478fadeccb37370dba58ba1a451fa2b62) |
 | 2026-12-04 11:12 | [3995900](https://github.com/kiyotec/AVerseHub/tree/3995900) | Pro League Golf Simulator | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a2098b31508636b062d4c498cf7785aa323346e6) |
 | 2026-12-04 11:11 | [4917140](https://github.com/kiyotec/AVerseHub/tree/4917140) | Hentai Academy: Echo Protocol | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a760556ee93d3a0a3f9c3ae1edb5173587edd58e) |
-| 2026-12-04 11:11 | [4793980](https://github.com/kiyotec/AVerseHub/tree/4793980) | Pest Protocol | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/c0c6178b319a87c2db944a3897329aca6fcd731c) |
 
 <!-- hubcap-updates:end -->
