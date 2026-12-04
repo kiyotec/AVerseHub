@@ -98,7 +98,7 @@ export function publish(appId, oldHead, files, gitIndex, remote = "origin", push
   const parent = oldHead ? ["-p", oldHead] : [];
   const commit = git([
     "-c", "user.name=github-actions[bot]", "-c", "user.email=41898282+github-actions[bot]@users.noreply.github.com",
-    "commit-tree", tree, ...parent, "-m", `Sync AppID ${appId} from Hubcap`,
+    "commit-tree", tree, ...parent, "-m", `Update AppID ${appId} data`,
   ], env);
   if (push) git(["push", remote, `${commit}:${branch}`]);
   return commit;

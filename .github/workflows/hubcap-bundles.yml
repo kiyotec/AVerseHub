@@ -1,10 +1,10 @@
-name: Sync Hubcap game bundles
+name: Sync game data
 
 on:
   workflow_dispatch:
     inputs:
       app_id:
-        description: AppID to add or refresh, or blank to discover recent Hubcap bundles
+        description: AppID to refresh, or blank to check all indexed game versions
         type: string
         required: false
       check_only:
@@ -36,6 +36,7 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
         with:
+          ref: main
           sparse-checkout: catalog
       - run: npm ci --prefix catalog --ignore-scripts --no-audit --no-fund
       - run: node catalog/patch-steam-user.mjs

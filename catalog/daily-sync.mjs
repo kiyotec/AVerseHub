@@ -101,6 +101,7 @@ async function main() {
             upstream.get(id) && upstream.get(id) !== refs.get(id) && revisions[id]?.upstreamCommit !== upstream.get(id))
           enqueue(queue, id, next, priority.has(id) || !!previous && previous.fingerprint !== next.fingerprint);
         builds[id] = { ...next, checkedAt: new Date().toISOString() }; scanned++;
+        if (revisions[id]?.change && !revisions[id].change.title && next.name) revisions[id].change.title = next.name;
         const known = index.games[id];
         if (known) index.games[id] = { ...known, state: matchesDepots(known.depots, next) ? 'ready' : 'waitingSource',
           steamBuildId: next.buildId, requiredDepots: next.depots, checkedAt: builds[id].checkedAt };
@@ -127,7 +128,7 @@ async function main() {
   if (!Number.isInteger(dailyLimit) || dailyLimit < 0 || dailyLimit > 5000) throw new Error('Invalid Hubcap daily budget');
   let usage = load('hubcap-usage.json', {});
   if (usage.day !== providerDay()) usage = { day: providerDay(), attempts: 0, blocked: false };
-  let downloaded = 0;
+  let downloaded = 0, publicDownloaded = 0;
   index.sourceStatus = 'available';
   const eligible = requested ? (queue[requested] ? [[requested, queue[requested]]] : []) : dueQueue(queue);
   const due = eligible.filter(([id]) => (!requested || id === requested) &&
@@ -137,18 +138,19 @@ async function main() {
   const deadline = Date.now() + 45 * 60_000;
   for (const [id, item] of due.slice(0, limit)) {
     if (Date.now() > deadline) { console.log('Run time budget reached; unfinished queue retained.'); break; }
-    if (!requested && index.games[id]?.revision === refs.get(id) && matchesDepots(index.games[id].depots, builds[id])) {
+    if (index.games[id]?.revision === refs.get(id) && matchesDepots(index.games[id].depots, builds[id]) && upstream.get(id) === revisions[id]?.upstreamCommit) {
       delete queue[id]; continue;
     }
     const temp = mkdtempSync(join(tmpdir(), 'aversehub-daily-'));
     try {
       let archive, source = 'hubcap';
       const publicCommit = upstream.get(id);
-      if (publicCommit && !matchesDepots(index.games[id]?.depots ?? {}, builds[id])) {
+      if (publicCommit && (!matchesDepots(index.games[id]?.depots ?? {}, builds[id]) || publicCommit !== revisions[id]?.upstreamCommit)) {
         try {
           const mapping = await readPublicMapping(id, publicCommit);
           if (matchesDepots(mapping, builds[id])) {
             const raw = await fetchPublicBundle(id, publicCommit, temp);
+            publicDownloaded++;
             const normalized = join(temp, 'public-flat.zip');
             execFileSync(process.env.PYTHON || 'python', [join(directory, 'normalize-public.py'), raw, normalized, id], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
             archive = normalized;
@@ -158,7 +160,7 @@ async function main() {
       }
       if (!archive) {
         if (!HUBCAP_API_KEY?.trim() || !canDownloadHubcap(usage, dailyLimit)) {
-          index.sourceStatus = HUBCAP_API_KEY?.trim() ? 'rateLimited' : 'authenticationRequired';
+          index.sourceStatus = !HUBCAP_API_KEY?.trim() ? 'authenticationRequired' : dailyLimit === 0 ? 'publicOnly' : 'rateLimited';
           console.log(`AppID ${id}: public source has no verified update; Hubcap budget exhausted, retained in queue`);
           continue;
         }
@@ -175,7 +177,7 @@ async function main() {
         continue;
       }
       const commit = publish(id, refs.get(id), files, join(temp, 'index'));
-      const change = describeChange(id, refs.get(id), commit, git);
+      const change = describeChange(id, revisions[id]?.change ? refs.get(id) : undefined, commit, git);
       if (change) change.title = revisions[id]?.change?.title ?? builds[id]?.name;
       revisions[id] = { ...revisions[id], commit, source, ...(publicCommit && { upstreamCommit: publicCommit }), checkedAt: new Date().toISOString(), ...(change && { change }) };
       refs.set(id, commit);
@@ -184,7 +186,7 @@ async function main() {
         steamBuildId: builds[id].buildId, requiredDepots: builds[id].depots, checkedAt: builds[id].checkedAt };
       if (ready) delete queue[id];
       else queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 3600_000, reason: 'Hubcap bundle is behind Steam' };
-      console.log(`AppID ${id}: ${ready ? 'current' : 'waiting for Hubcap'}; revision ${commit}`);
+      console.log(`AppID ${id}: ${ready ? 'current' : 'waiting for source'} via ${source}; revision ${commit}`);
     } catch (error) {
       failed++; queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 3600_000, reason: `Sync failed${error.status ? ' HTTP ' + error.status : ''}` };
       console.error(`AppID ${id}: ${error.message}`);
@@ -203,7 +205,7 @@ async function main() {
   }
   index.pending = Object.keys(queue).length; index.failed = failed; save('game-updates.json', index);
   refreshReadme(revisions);
-  const report = `Daily scan: ${scanned} Steam apps checked; ${downloaded} bundles fetched; ${index.pending} queued; ${failed} failed.`;
+  const report = `Daily scan: ${scanned} Steam apps checked; ${publicDownloaded} public archives and ${downloaded} Hubcap bundles fetched; ${index.pending} queued; ${failed} failed.`;
   console.log(report);
   if (process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n', { flag: 'a' });
   if (failed) process.exitCode = 1;
