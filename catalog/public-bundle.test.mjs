@@ -11,7 +11,7 @@ import { matchesDepots } from './daily-sync.mjs';
 test('Reads an immutable public Lua without executing script text', async () => {
   const result = await readPublicMapping('42', 'a'.repeat(40), async url => {
     assert.equal(url, 'https://raw.githubusercontent.com/DrxmReal/WhoziaoHub/' + 'a'.repeat(40) + '/42.lua');
-    return new Response('setManifestid(43,"9999999999999999999")\nmalicious_function()');
+    return new Response('-- setManifestid(43,"1")\nsetManifestid(43,"9999999999999999999")\nmalicious_function()');
   });
   assert.equal(result['43'], '9999999999999999999');
   assert.equal(matchesDepots(result, { depots: { 43: '9999999999999999999' } }), true);

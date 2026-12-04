@@ -10,7 +10,8 @@ export async function readPublicMapping(appId, commit, request = fetch) {
   if (!response.ok) throw new Error(`Public Lua returned HTTP ${response.status}`);
   const text = await limited(response, 2 * 1024 * 1024);
   const depots = {};
-  for (const match of text.toString('utf8').matchAll(/setmanifestid\(\s*([1-9][0-9]*)\s*,\s*["']?([1-9][0-9]*)["']?\s*(?:,\s*[0-9]+\s*)?\)/gi)) {
+  const lua = text.toString('utf8').replace(/--\[\[[\s\S]*?\]\]|--[^\r\n]*/g, '');
+  for (const match of lua.matchAll(/setmanifestid\(\s*([1-9][0-9]*)\s*,\s*["']?([1-9][0-9]*)["']?\s*(?:,\s*[0-9]+\s*)?\)/gi)) {
     if (depots[match[1]] && depots[match[1]] !== match[2]) throw new Error('Conflicting public depot mapping');
     depots[match[1]] = match[2];
   }

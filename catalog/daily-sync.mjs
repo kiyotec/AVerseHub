@@ -31,7 +31,8 @@ export function steamBuild(info) {
   }
   if (!Object.keys(depots).length) return null;
   const ordered = Object.fromEntries(Object.entries(depots).sort(([a], [b]) => Number(a) - Number(b)));
-  return { buildId: String(branch.buildid), depots: ordered, updated: Number(branch.timeupdated ?? 0),
+  return { name: typeof info.common?.name === 'string' ? info.common.name.trim().slice(0, 500) : null,
+    buildId: String(branch.buildid), depots: ordered, updated: Number(branch.timeupdated ?? 0),
     fingerprint: createHash('sha256').update(JSON.stringify(ordered)).digest('hex') };
 }
 
@@ -168,9 +169,14 @@ async function main() {
       execFileSync(process.env.PYTHON || 'python', [join(directory, 'validate-bundle.py'), archive, id, files], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
       const mapping = JSON.parse(readFileSync(join(files, id + '.json'), 'utf8')).depot;
       const depots = Object.fromEntries(Object.entries(mapping).map(([depot, row]) => [depot, String(row.manifests.public.gid)]));
+      if (!matchesDepots(depots, builds[id])) {
+        queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 3600_000, reason: `${source} bundle is behind Steam` };
+        console.log(`AppID ${id}: validated bundle is behind Steam; current branch was not replaced`);
+        continue;
+      }
       const commit = publish(id, refs.get(id), files, join(temp, 'index'));
       const change = describeChange(id, refs.get(id), commit, git);
-      if (change) change.title = revisions[id]?.change?.title;
+      if (change) change.title = revisions[id]?.change?.title ?? builds[id]?.name;
       revisions[id] = { ...revisions[id], commit, source, ...(publicCommit && { upstreamCommit: publicCommit }), checkedAt: new Date().toISOString(), ...(change && { change }) };
       refs.set(id, commit);
       const ready = matchesDepots(depots, builds[id]);
