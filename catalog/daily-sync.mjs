@@ -118,6 +118,7 @@ async function main() {
   const limit = Number(process.env.HUBCAP_SYNC_LIMIT || 1000);
   if (!Number.isInteger(limit) || limit < 1 || limit > 5000) throw new Error('HUBCAP_SYNC_LIMIT must be 1–5000');
   let downloaded = 0;
+  index.sourceStatus = 'available';
   for (const [id, item] of dueQueue(queue).slice(0, limit)) {
     const temp = mkdtempSync(join(tmpdir(), 'aversehub-daily-'));
     try {
@@ -135,10 +136,10 @@ async function main() {
       index.games[id] = { revision: commit, state: ready ? 'ready' : 'waitingSource', depots,
         steamBuildId: builds[id].buildId, requiredDepots: builds[id].depots, checkedAt: builds[id].checkedAt };
       if (ready) delete queue[id];
-      else queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 20 * 3600_000, reason: 'Hubcap bundle is behind Steam' };
+      else queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 3600_000, reason: 'Hubcap bundle is behind Steam' };
       console.log(`AppID ${id}: ${ready ? 'current' : 'waiting for Hubcap'}; revision ${commit}`);
     } catch (error) {
-      failed++; queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 20 * 3600_000, reason: `Sync failed${error.status ? ' HTTP ' + error.status : ''}` };
+      failed++; queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 3600_000, reason: `Sync failed${error.status ? ' HTTP ' + error.status : ''}` };
       console.error(`AppID ${id}: ${error.message}`);
       if ([401, 403, 429].includes(error.status)) {
         index.sourceStatus = error.status === 429 ? 'rateLimited' : 'authenticationRequired';
