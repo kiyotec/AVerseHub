@@ -1,42 +1,32 @@
 {
-    "appid": 2526310,
-    "name": "Out of Sight",
-    "type": "Game",
-    "schinese_name": "熊视眈眈 (Out of Sight)",
-    "isfreeapp": 0,
-    "update_time": "2025-07-23 19:11:13",
-    "change_number": 30212352,
-    "depot": {
-        "228989": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "228990": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "2526311": {
-            "manifests": {
-                "public": {
-                    "gid": "1249240611657929242",
-                    "size": "5163933438",
-                    "download": "4256672624"
-                }
-            },
-            "decryptionkey": "4d96d2024ac336424c26d995e45c7d983e97f71552e8d67e3d794e182b21fc57"
-        },
-        "branches": {
-            "public": {
-                "buildid": "19145137",
-                "timeupdated": "1751979503"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "228989": {
+      "manifests": {
+        "public": {
+          "gid": "5753583882400741046"
+        }
+      }
+    },
+    "228990": {
+      "manifests": {
+        "public": {
+          "gid": "1829726630299308803"
+        }
+      }
+    },
+    "2526311": {
+      "manifests": {
+        "public": {
+          "gid": "8633769916690362318"
+        }
+      }
+    },
+    "4054300": {
+      "manifests": {
+        "public": {
+          "gid": "225180966544067252"
+        }
+      }
     }
+  }
 }
