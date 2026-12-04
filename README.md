@@ -6,6 +6,11 @@
 
 | Giờ Việt Nam | AppID | Tên game | Thao tác | File thay đổi |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 19:09 | [2526310](https://github.com/kiyotec/AVerseHub/tree/2526310) | — | Cập nhật | [4 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/733a9ff55bf7d7b647e4bceaeaf6a4578336ce34) |
+| 2026-12-04 19:09 | [2456350](https://github.com/kiyotec/AVerseHub/tree/2456350) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/a41c32e8eb8d8e7abd048e10a9a25e857f800ed4) |
+| 2026-12-04 19:09 | [2396990](https://github.com/kiyotec/AVerseHub/tree/2396990) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/346e46f9a263401126502d3b6a87d5a432eb2678) |
+| 2026-12-04 19:09 | [1631080](https://github.com/kiyotec/AVerseHub/tree/1631080) | — | Cập nhật | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/615a7824552591d6850854e1b7deacab30fe2a34) |
+| 2026-12-04 19:08 | [1370050](https://github.com/kiyotec/AVerseHub/tree/1370050) | — | Cập nhật | [2 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/1d168ca290002c43c69b624b97b6f9c19abe1bbc) |
 | 2026-12-04 18:41 | [4294670](https://github.com/kiyotec/AVerseHub/tree/4294670) | Aurora Protocol | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/2e60c0f4c30a687b2dfc1d83325f13b04829ead0) |
 | 2026-12-04 18:41 | [4045760](https://github.com/kiyotec/AVerseHub/tree/4045760) | Project: Home! | Cập nhật | [2 thêm, 2 sửa, 2 xóa](https://github.com/kiyotec/AVerseHub/commit/d83124942c4c32208906b0fba160b08409ff0448) |
 | 2026-12-04 18:41 | [3699850](https://github.com/kiyotec/AVerseHub/tree/3699850) | The Devil's Due | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/1719077e13fdd870f749ff67d8d6444ff4f8d592) |
@@ -16,10 +21,5 @@
 | 2026-12-04 11:12 | [3995900](https://github.com/kiyotec/AVerseHub/tree/3995900) | Pro League Golf Simulator | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a2098b31508636b062d4c498cf7785aa323346e6) |
 | 2026-12-04 11:11 | [4917140](https://github.com/kiyotec/AVerseHub/tree/4917140) | Hentai Academy: Echo Protocol | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a760556ee93d3a0a3f9c3ae1edb5173587edd58e) |
 | 2026-12-04 11:11 | [4793980](https://github.com/kiyotec/AVerseHub/tree/4793980) | Pest Protocol | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/c0c6178b319a87c2db944a3897329aca6fcd731c) |
-| 2026-12-04 11:11 | [4200960](https://github.com/kiyotec/AVerseHub/tree/4200960) | Thief: The Dark Project Remastered | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/740987394acd6247e3d2e1b89396b7604f3225be) |
-| 2026-12-03 09:08 | [5073100](https://github.com/kiyotec/AVerseHub/tree/5073100) | Cyber Classics Collection | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/db687d08af9fdb79638763a599ee6f0ebdd3d57d) |
-| 2026-12-03 09:08 | [5268260](https://github.com/kiyotec/AVerseHub/tree/5268260) | Cheeseonomics Deluxe | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/0dcc92c160e7b44ff2b3172e7b4c6959f9ceed40) |
-| 2026-12-03 09:08 | [5303460](https://github.com/kiyotec/AVerseHub/tree/5303460) | Enamelist: Tidy Up the Pin Collection | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/3db0cf290a28442d846a6bee31f4233a4d430107) |
-| 2026-12-03 09:08 | [5490700](https://github.com/kiyotec/AVerseHub/tree/5490700) | Her Private Collection: Hentai Merge | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/5f14b650657043c25480d7b82e0ef2cd26e360e0) |
 
 <!-- hubcap-updates:end -->
