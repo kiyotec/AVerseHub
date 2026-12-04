@@ -128,7 +128,9 @@ async function main() {
   if (usage.day !== providerDay()) usage = { day: providerDay(), attempts: 0, blocked: false };
   let downloaded = 0;
   index.sourceStatus = 'available';
-  const due = dueQueue(queue).filter(([id]) => !requested || id === requested);
+  const eligible = requested ? (queue[requested] ? [[requested, queue[requested]]] : []) : dueQueue(queue);
+  const due = eligible.filter(([id]) => (!requested || id === requested) &&
+    (process.env.PUBLIC_CHANGES_ONLY !== 'true' || upstream.get(id) && upstream.get(id) !== refs.get(id)));
   // Check changed public branches before spending any of the personal API quota.
   due.sort((a, b) => Number(b[1].priority) - Number(a[1].priority) || Number(!!upstream.get(b[0]) && upstream.get(b[0]) !== refs.get(b[0])) - Number(!!upstream.get(a[0]) && upstream.get(a[0]) !== refs.get(a[0])));
   const deadline = Date.now() + 45 * 60_000;
@@ -146,8 +148,9 @@ async function main() {
           const mapping = await readPublicMapping(id, publicCommit);
           if (matchesDepots(mapping, builds[id])) {
             const raw = await fetchPublicBundle(id, publicCommit, temp);
-            archive = join(temp, 'public-flat.zip');
-            execFileSync(process.env.PYTHON || 'python', [join(directory, 'normalize-public.py'), raw, archive, id], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
+            const normalized = join(temp, 'public-flat.zip');
+            execFileSync(process.env.PYTHON || 'python', [join(directory, 'normalize-public.py'), raw, normalized, id], { env: gitEnv, stdio: 'inherit', timeout: 60_000 });
+            archive = normalized;
             source = 'whoziao';
           } else console.log(`AppID ${id}: public source is behind Steam; preserving current branch`);
         } catch (error) { console.warn(`AppID ${id}: public source unavailable or invalid: ${error.message}`); }

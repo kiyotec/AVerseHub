@@ -15,8 +15,10 @@ with ZipFile(source) as archive:
         path = PurePosixPath(entry.filename)
         if entry.is_dir():
             continue
-        if len(path.parts) != 2 or ".." in path.parts or "\\" in entry.filename or ":" in entry.filename or stat.S_ISLNK(entry.external_attr >> 16):
+        if path.is_absolute() or ".." in path.parts or "\\" in entry.filename or ":" in entry.filename or stat.S_ISLNK(entry.external_attr >> 16):
             raise ValueError("Unexpected public archive path")
+        if len(path.parts) != 2:
+            continue  # Repository workflows/docs are not game data and are never copied.
         name = path.name
         if name not in (f"{app_id}.lua", f"{app_id}.json", "key.vdf") and not re.fullmatch(r"[1-9][0-9]*_[1-9][0-9]*\.manifest", name, re.I):
             continue

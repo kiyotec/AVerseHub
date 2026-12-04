@@ -15,6 +15,10 @@ on:
         description: Use the public source only without any Hubcap downloads
         type: boolean
         default: false
+      public_changes_only:
+        description: Process only public branches that differ from our repository
+        type: boolean
+        default: false
   schedule:
     - cron: '17 5 * * *'
 
@@ -45,6 +49,7 @@ jobs:
           APP_ID: ${{ inputs.app_id }}
           TRIGGER: ${{ github.event_name }}
           SYNC_CHECK_ONLY: ${{ inputs.check_only }}
+          PUBLIC_CHANGES_ONLY: ${{ inputs.public_changes_only }}
         run: |
           if [ -n "$APP_ID" ]; then
             node catalog/daily-sync.mjs "$APP_ID"

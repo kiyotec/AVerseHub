@@ -32,7 +32,7 @@ test('Normalizes public payloads and rejects ZIP traversal', () => {
   const temp = mkdtempSync(join(tmpdir(), 'public-source-test-'));
   try {
     const input = join(temp, 'input.zip'), output = join(temp, 'flat.zip');
-    execFileSync('python', ['-c', 'import sys,zipfile;z=zipfile.ZipFile(sys.argv[1],"w");z.writestr("Repo-commit/42.lua","addappid(42)");z.writestr("Repo-commit/README.md","ignored");z.close()', input]);
+    execFileSync('python', ['-c', 'import sys,zipfile;z=zipfile.ZipFile(sys.argv[1],"w");z.writestr("Repo-commit/42.lua","addappid(42)");z.writestr("Repo-commit/README.md","ignored");z.writestr("Repo-commit/.github/workflows/ignored.yml","ignored");z.close()', input]);
     const normalize = fileURLToPath(new URL('./normalize-public.py', import.meta.url));
     execFileSync('python', [normalize, input, output, '42']);
     const names = execFileSync('python', ['-c', 'import sys,zipfile;print(",".join(zipfile.ZipFile(sys.argv[1]).namelist()))', output], { encoding: 'utf8' }).trim();
