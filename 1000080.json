@@ -1,46 +1,18 @@
 {
-    "appid": 1000080,
-    "name": "Zengeon",
-    "type": "Game",
-    "schinese_name": "神明在上",
-    "isfreeapp": 0,
-    "update_time": "2025-06-26 07:29:27",
-    "change_number": 29756575,
-    "depot": {
-        "baselanguages": "english,koreana,schinese,tchinese,japanese",
-        "hasdepotsindlc": "1",
-        "1000081": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "8103406791774249296",
-                    "size": "928335729",
-                    "download": "381006608"
-                }
-            },
-            "decryptionkey": "8a403cc12be901bcc6b958cc0fb1e3eead597e17fac347e68c1fa77500023a85"
-        },
-        "1000082": {
-            "config": {
-                "oslist": "macos"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "7111198692116798018",
-                    "size": "946771703",
-                    "download": "388014912"
-                }
-            },
-            "decryptionkey": "6c66a89d1e5ee120e1216b96db010cfd1af75f1b1c41b70f4a2a5cfce900fae8"
-        },
-        "branches": {
-            "public": {
-                "buildid": "5218071",
-                "timeupdated": "1593156374"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1000081": {
+      "manifests": {
+        "public": {
+          "gid": "8103406791774249296"
+        }
+      }
+    },
+    "1000082": {
+      "manifests": {
+        "public": {
+          "gid": "7111198692116798018"
+        }
+      }
     }
+  }
 }
