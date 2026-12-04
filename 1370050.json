@@ -1,42 +1,25 @@
 {
-    "appid": 1370050,
-    "name": "Trek to Yomi",
-    "type": "Game",
-    "schinese_name": "黄泉之路",
-    "isfreeapp": 0,
-    "update_time": "2025-07-23 01:17:38",
-    "change_number": 30196519,
-    "depot": {
-        "228988": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "228990": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "1370051": {
-            "manifests": {
-                "public": {
-                    "gid": "6525327624234159287",
-                    "size": "9924841813",
-                    "download": "8754673232"
-                }
-            },
-            "decryptionkey": "a07211cd8ea7b3657552476d07beae8090dc8eb619139b58e5c1d4ab59ddde62"
-        },
-        "branches": {
-            "public": {
-                "buildid": "10443135",
-                "timeupdated": "1675343569"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "228988": {
+      "manifests": {
+        "public": {
+          "gid": "6645201662696499616"
+        }
+      }
+    },
+    "228990": {
+      "manifests": {
+        "public": {
+          "gid": "1829726630299308803"
+        }
+      }
+    },
+    "1370051": {
+      "manifests": {
+        "public": {
+          "gid": "6525327624234159287"
+        }
+      }
     }
+  }
 }
