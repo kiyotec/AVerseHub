@@ -7,6 +7,10 @@ on:
         description: AppID to add or refresh, or blank to discover recent Hubcap bundles
         type: string
         required: false
+      check_only:
+        description: Check Steam versions without spending Hubcap download quota
+        type: boolean
+        default: false
   schedule:
     - cron: '17 3 * * *'
 
@@ -35,6 +39,7 @@ jobs:
           HUBCAP_SYNC_LIMIT: ${{ vars.HUBCAP_SYNC_LIMIT }}
           APP_ID: ${{ inputs.app_id }}
           TRIGGER: ${{ github.event_name }}
+          SYNC_CHECK_ONLY: ${{ inputs.check_only }}
         run: |
           if [ -n "$HUBCAP_API_KEY" ]; then
             if [ -n "$APP_ID" ]; then

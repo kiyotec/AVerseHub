@@ -93,10 +93,11 @@ async function main() {
         if (!next) { unavailable++; continue; }
         const previous = builds[id];
         if (requested || !previous || previous.fingerprint !== next.fingerprint || index.games[id]?.state === 'waitingSource')
-          enqueue(queue, id, next, priority.has(id));
+          enqueue(queue, id, next, priority.has(id) || !!previous && previous.fingerprint !== next.fingerprint);
         builds[id] = { ...next, checkedAt: new Date().toISOString() }; scanned++;
         const known = index.games[id];
-        if (known && !matchesDepots(known.depots, next)) index.games[id] = { ...known, state: 'waitingSource', steamBuildId: next.buildId };
+        if (known) index.games[id] = { ...known, state: matchesDepots(known.depots, next) ? 'ready' : 'waitingSource',
+          steamBuildId: next.buildId, requiredDepots: next.depots, checkedAt: builds[id].checkedAt };
       }
       save('steam-builds.json', builds); save('update-queue.json', queue);
       console.log(`Steam scan: ${offset + batch.length}/${ids.length}; valid ${scanned}; unavailable ${unavailable}`);
@@ -106,6 +107,14 @@ async function main() {
   index.checkedAt = new Date().toISOString();
   index.scan = { requested: ids.length, scanned, unavailable, completed: true };
   save('game-updates.json', index);
+  if (process.env.SYNC_CHECK_ONLY === 'true') {
+    index.pending = Object.keys(queue).length;
+    save('game-updates.json', index);
+    const report = `Steam metadata scan completed: ${scanned}/${ids.length} available; ${unavailable} unavailable; bundle downloads not requested.`;
+    console.log(report);
+    if (process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n', { flag: 'a' });
+    return;
+  }
   const limit = Number(process.env.HUBCAP_SYNC_LIMIT || 1000);
   if (!Number.isInteger(limit) || limit < 1 || limit > 5000) throw new Error('HUBCAP_SYNC_LIMIT must be 1–5000');
   let downloaded = 0;
@@ -131,7 +140,12 @@ async function main() {
     } catch (error) {
       failed++; queue[id] = { ...item, priority: false, attempts: item.attempts + 1, retryAfter: Date.now() + 20 * 3600_000, reason: `Sync failed${error.status ? ' HTTP ' + error.status : ''}` };
       console.error(`AppID ${id}: ${error.message}`);
-      if ([401, 403, 429].includes(error.status)) { console.error('Authentication or quota blocked; remaining queue retained.'); break; }
+      if ([401, 403, 429].includes(error.status)) {
+        index.sourceStatus = error.status === 429 ? 'rateLimited' : 'authenticationRequired';
+        index.sourceCheckedAt = new Date().toISOString();
+        save('game-updates.json', index);
+        console.error('Authentication or quota blocked; remaining queue retained.'); break;
+      }
     } finally {
       rmSync(temp, { recursive: true, force: true });
       save('hubcap-revisions.json', revisions); save('update-queue.json', queue); save('game-updates.json', index);
