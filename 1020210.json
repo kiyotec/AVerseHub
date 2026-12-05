@@ -1,31 +1,11 @@
 {
-    "appid": 1020210,
-    "name": "LAB2-UndeR GrounD-",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-20 09:18:02",
-    "change_number": 30152965,
-    "depot": {
-        "baselanguages": "english",
-        "1020211": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "1889890119721841030",
-                    "size": "293576073",
-                    "download": "291347904"
-                }
-            },
-            "decryptionkey": "dc4f0b37455b6ce1b023e923ad33666b29b330f293c6aa5f36091cdd7122b3b7"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3500793",
-                "timeupdated": "1548399355"
-            }
+  "depot": {
+    "1020211": {
+      "manifests": {
+        "public": {
+          "gid": "1889890119721841030"
         }
+      }
     }
+  }
 }
