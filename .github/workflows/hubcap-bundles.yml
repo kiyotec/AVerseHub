@@ -40,7 +40,7 @@ jobs:
           sparse-checkout: catalog
       - run: npm ci --prefix catalog --ignore-scripts --no-audit --no-fund
       - run: node catalog/patch-steam-user.mjs
-      - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/public-bundle.test.mjs catalog/discord/worker.test.mjs
+      - run: node --test catalog/bundles.test.mjs catalog/daily-sync.test.mjs catalog/public-bundle.test.mjs catalog/update-notices.test.mjs catalog/discord/worker.test.mjs
       - name: Sync Lua and manifests
         id: bundles
         env:
@@ -62,6 +62,7 @@ jobs:
         run: |
           if [ ! -f catalog/hubcap-revisions.json ]; then exit 0; fi
           git add catalog/hubcap-revisions.json README.md
+          if [ -d catalog/update-notices ]; then git add catalog/update-notices; fi
           for file in catalog/steam-builds.json catalog/update-queue.json catalog/game-updates.json catalog/hubcap-usage.json; do
             if [ -f "$file" ]; then git add "$file"; fi
           done

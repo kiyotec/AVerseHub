@@ -9,6 +9,7 @@ import { validAppId, fetchBundle } from './fetch-bundle.mjs';
 import { publish } from './sync-bundles.mjs';
 import { describeChange, refreshReadme } from './bundle-report.mjs';
 import { publicSource, readPublicMapping, fetchPublicBundle, providerDay, canDownloadHubcap } from './public-bundle.mjs';
+import { saveNoticeShards } from './update-notices.mjs';
 
 const directory = fileURLToPath(new URL('.', import.meta.url));
 const { HUBCAP_API_KEY, ...gitEnv } = process.env;
@@ -117,6 +118,7 @@ async function main() {
   if (process.env.SYNC_CHECK_ONLY === 'true') {
     index.pending = Object.keys(queue).length;
     save('game-updates.json', index);
+    saveNoticeShards(directory, builds, refs, load('hubcap-usage.json', {}), Number(process.env.HUBCAP_DAILY_LIMIT || 25));
     const report = `Steam metadata scan completed: ${scanned}/${ids.length} available; ${unavailable} unavailable; bundle downloads not requested.`;
     console.log(report);
     if (process.env.GITHUB_STEP_SUMMARY) writeFileSync(process.env.GITHUB_STEP_SUMMARY, report + '\n', { flag: 'a' });
@@ -178,6 +180,7 @@ async function main() {
       }
       const commit = publish(id, refs.get(id), files, join(temp, 'index'));
       const change = describeChange(id, revisions[id]?.change ? refs.get(id) : undefined, commit, git);
+      refs.set(id, commit);
       if (change) change.title = revisions[id]?.change?.title ?? builds[id]?.name;
       revisions[id] = { ...revisions[id], commit, source, ...(publicCommit && { upstreamCommit: publicCommit }), checkedAt: new Date().toISOString(), ...(change && { change }) };
       refs.set(id, commit);
@@ -194,7 +197,7 @@ async function main() {
         index.sourceStatus = error.status === 429 ? 'rateLimited' : 'authenticationRequired';
         index.sourceCheckedAt = new Date().toISOString();
         save('game-updates.json', index);
-        usage.blocked = true; save('hubcap-usage.json', usage);
+        usage.blocked = true; usage.reason = error.status === 429 ? 'rateLimited' : 'authenticationRequired'; save('hubcap-usage.json', usage);
         console.error('Hubcap blocked; remaining queue retained. Public-source processing continues.');
       }
     } finally {
@@ -204,6 +207,7 @@ async function main() {
     await pause(2200);
   }
   index.pending = Object.keys(queue).length; index.failed = failed; save('game-updates.json', index);
+  saveNoticeShards(directory, builds, refs, usage, dailyLimit);
   refreshReadme(revisions);
   const report = `Daily scan: ${scanned} Steam apps checked; ${publicDownloaded} public archives and ${downloaded} Hubcap bundles fetched; ${index.pending} queued; ${failed} failed.`;
   console.log(report);
