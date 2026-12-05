@@ -1,27 +1,11 @@
 {
-    "appid": 1013130,
-    "name": "Happy Anime Puzzle",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-19 01:18:35",
-    "change_number": 30141307,
-    "depot": {
-        "1013131": {
-            "manifests": {
-                "public": {
-                    "gid": "60232334619637698",
-                    "size": "348665326",
-                    "download": "145014672"
-                }
-            },
-            "decryptionkey": "c299f227ea570b52f88005a91f8fee2fda4a7adad1ee30f1b76b5abb619c1258"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3709253",
-                "timeupdated": "1554391727"
-            }
+  "depot": {
+    "1013131": {
+      "manifests": {
+        "public": {
+          "gid": "60232334619637698"
         }
+      }
     }
+  }
 }
