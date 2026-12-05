@@ -1,27 +1,11 @@
 {
-    "appid": 1002490,
-    "name": "Roulette Simulator 2",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-27 03:49:39",
-    "change_number": 29778442,
-    "depot": {
-        "1002491": {
-            "manifests": {
-                "public": {
-                    "gid": "4746075673066636480",
-                    "size": "1470542171",
-                    "download": "464469888"
-                }
-            },
-            "decryptionkey": "81a88db650e0076645c5145385116609c93f9eae1cef3a6232768ca61a5a0c2a"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3435223",
-                "timeupdated": "1546228649"
-            }
+  "depot": {
+    "1002491": {
+      "manifests": {
+        "public": {
+          "gid": "4746075673066636480"
         }
+      }
     }
+  }
 }
