@@ -1,31 +1,11 @@
 {
-    "appid": 1019990,
-    "name": "DYNASTY WARRIORS 9: Gan Ning \"Samurai Costume\" / 甘寧「武者風コスチューム」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:58",
-    "change_number": 26201212,
-    "depot": {
-        "1019990": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "7777717382367667168",
-                    "size": "45376104",
-                    "download": "45258288"
-                }
-            },
-            "dlcappid": "1019990",
-            "decryptionkey": "ac399c92f4f52c31ca8765f9fb9151a31a9951b2549e9c9bbb04463654d95e1d"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3663190",
-                "timeupdated": "1553063655"
-            }
+  "depot": {
+    "1019990": {
+      "manifests": {
+        "public": {
+          "gid": "7777717382367667168"
         }
+      }
     }
+  }
 }
