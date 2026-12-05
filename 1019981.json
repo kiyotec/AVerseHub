@@ -1,31 +1,11 @@
 {
-    "appid": 1019981,
-    "name": "DYNASTY WARRIORS 9: Lu Su Special Scenario / 魯粛「追加ＩＦシナリオセット」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:55",
-    "change_number": 26201212,
-    "depot": {
-        "1019981": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "528222707624765646",
-                    "size": "630526458",
-                    "download": "602059920"
-                }
-            },
-            "dlcappid": "1019981",
-            "decryptionkey": "01a76e18abf5c2d1a5db9ceffeed1b7b3f85017c675f4a5960adf8fb9820e1ac"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3721086",
-                "timeupdated": "1554794707"
-            }
+  "depot": {
+    "1019981": {
+      "manifests": {
+        "public": {
+          "gid": "528222707624765646"
         }
+      }
     }
+  }
 }
