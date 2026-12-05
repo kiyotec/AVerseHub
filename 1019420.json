@@ -1,30 +1,11 @@
 {
-    "appid": 1019420,
-    "name": "Horny Girl",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-02 13:31:12",
-    "change_number": 29318496,
-    "depot": {
-        "1019421": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "7216417035474914843",
-                    "size": "368320024",
-                    "download": "58529008"
-                }
-            },
-            "decryptionkey": "7732892357924565c6b09283b0b4cb3eaa128a8a42bcf043fc70c6cf4d7cda3e"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3687964",
-                "timeupdated": "1553772199"
-            }
+  "depot": {
+    "1019421": {
+      "manifests": {
+        "public": {
+          "gid": "7216417035474914843"
         }
+      }
     }
+  }
 }
