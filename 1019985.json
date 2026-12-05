@@ -1,31 +1,11 @@
 {
-    "appid": 1019985,
-    "name": "DYNASTY WARRIORS 9: Lianshi \"Knight Costume\" / 練師「騎士風コスチューム」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:57",
-    "change_number": 26201212,
-    "depot": {
-        "1019985": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "2445922986659897054",
-                    "size": "44359656",
-                    "download": "44218976"
-                }
-            },
-            "dlcappid": "1019985",
-            "decryptionkey": "459a8b0cee68845f49ca08be9df76eaafd5f7c6daaecf2f1fb392099c485aca4"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3616878",
-                "timeupdated": "1551776669"
-            }
+  "depot": {
+    "1019985": {
+      "manifests": {
+        "public": {
+          "gid": "2445922986659897054"
         }
+      }
     }
+  }
 }
