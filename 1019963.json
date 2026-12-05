@@ -1,31 +1,11 @@
 {
-    "appid": 1019963,
-    "name": "DYNASTY WARRIORS 9: Xun Yu \"Knight Costume\" / 荀彧「騎士風コスチューム」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:52",
-    "change_number": 26201212,
-    "depot": {
-        "1019963": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "3448899852334289705",
-                    "size": "60829928",
-                    "download": "60825376"
-                }
-            },
-            "dlcappid": "1019963",
-            "decryptionkey": "4626d27594ebea378a66f8d08b917bc3c7faf34de06fc753b2d7018c38d54e7c"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3511261",
-                "timeupdated": "1550109942"
-            }
+  "depot": {
+    "1019963": {
+      "manifests": {
+        "public": {
+          "gid": "3448899852334289705"
         }
+      }
     }
+  }
 }
