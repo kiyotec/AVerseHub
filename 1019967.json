@@ -1,31 +1,11 @@
 {
-    "appid": 1019967,
-    "name": "DYNASTY WARRIORS 9: Additional Weapon \"Crossed Pike\" / 追加武器「十字戟」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:53",
-    "change_number": 26201212,
-    "depot": {
-        "1019967": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "4883899988028996158",
-                    "size": "15983032",
-                    "download": "11365792"
-                }
-            },
-            "dlcappid": "1019967",
-            "decryptionkey": "27397d650ffd59c48921f66f3039b1bd336117803b7366abddf822e7eaca9fcc"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3563366",
-                "timeupdated": "1550205763"
-            }
+  "depot": {
+    "1019967": {
+      "manifests": {
+        "public": {
+          "gid": "4883899988028996158"
         }
+      }
     }
+  }
 }
