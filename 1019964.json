@@ -1,31 +1,11 @@
 {
-    "appid": 1019964,
-    "name": "DYNASTY WARRIORS 9: Guan Yinping \"Knight Costume\" / 関銀屏「騎士風コスチューム」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:52",
-    "change_number": 26201212,
-    "depot": {
-        "1019964": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "6204180802377173536",
-                    "size": "42460008",
-                    "download": "42247216"
-                }
-            },
-            "dlcappid": "1019964",
-            "decryptionkey": "6cb115fab352eed480ad135d74111966c9696bb29be8322b42b8e96f1dcfbdf8"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3511265",
-                "timeupdated": "1550110000"
-            }
+  "depot": {
+    "1019964": {
+      "manifests": {
+        "public": {
+          "gid": "6204180802377173536"
         }
+      }
     }
+  }
 }
