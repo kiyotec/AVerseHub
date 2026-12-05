@@ -1,38 +1,18 @@
 {
-    "appid": 1015350,
-    "name": "Your Home",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 12:57:15",
-    "change_number": 29333248,
-    "depot": {
-        "1015351": {
-            "manifests": {
-                "public": {
-                    "gid": "6669798278447381015",
-                    "size": "178465249",
-                    "download": "61807056"
-                }
-            },
-            "decryptionkey": "efda3cadfd6a3ee1c8ed9698e4070ece65c53ade3002efac84d9e044e99a5f18"
-        },
-        "1039740": {
-            "manifests": {
-                "public": {
-                    "gid": "2924617524181603483",
-                    "size": "696795",
-                    "download": "657648"
-                }
-            },
-            "dlcappid": "1039740",
-            "decryptionkey": "8981c224bd1b71d2c40d9ccc132108219f9aad87b2c78c701a737687f767be0c"
-        },
-        "branches": {
-            "public": {
-                "buildid": "5927608",
-                "timeupdated": "1607195998"
-            }
+  "depot": {
+    "1015351": {
+      "manifests": {
+        "public": {
+          "gid": "6669798278447381015"
         }
+      }
+    },
+    "1039740": {
+      "manifests": {
+        "public": {
+          "gid": "2924617524181603483"
+        }
+      }
     }
+  }
 }
