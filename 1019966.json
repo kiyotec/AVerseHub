@@ -1,31 +1,11 @@
 {
-    "appid": 1019966,
-    "name": "DYNASTY WARRIORS 9: Additional Weapon \"Tooth & Nail\" / 追加武器「投牙弓」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:53",
-    "change_number": 26201212,
-    "depot": {
-        "1019966": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "8257711631793934205",
-                    "size": "19996668",
-                    "download": "9981664"
-                }
-            },
-            "dlcappid": "1019966",
-            "decryptionkey": "0eb600f4ca81a67a4d4a1af63b18d0aceb184849ecf02c39aeb6062c1f66faed"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3563363",
-                "timeupdated": "1550205736"
-            }
+  "depot": {
+    "1019966": {
+      "manifests": {
+        "public": {
+          "gid": "8257711631793934205"
         }
+      }
     }
+  }
 }
