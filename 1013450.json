@@ -1,31 +1,11 @@
 {
-    "appid": 1013450,
-    "name": "Triton Survival",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-04 03:10:52",
-    "change_number": 29889590,
-    "depot": {
-        "1013451": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "6094407185179146748",
-                    "size": "10036581331",
-                    "download": "3073473424"
-                }
-            },
-            "decryptionkey": "42fbb208cf03ae470aecdd1a3f3924898088867510d17791731927de051674e5"
-        },
-        "branches": {
-            "public": {
-                "buildid": "18614437",
-                "timeupdated": "1748534786"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1013451": {
+      "manifests": {
+        "public": {
+          "gid": "6094407185179146748"
+        }
+      }
     }
+  }
 }
