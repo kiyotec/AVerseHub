@@ -6,20 +6,20 @@
 
 | Giờ Việt Nam | AppID | Tên game | Thao tác | File thay đổi |
 | --- | --- | --- | --- | --- |
-| 2026-12-04 19:09 | [5178240](https://github.com/kiyotec/AVerseHub/tree/5178240) | Just Weeding | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/47a27c31d63c7c95d0b384ecdb6970ef0cfd403c) |
-| 2026-12-04 19:09 | [2526310](https://github.com/kiyotec/AVerseHub/tree/2526310) | — | Cập nhật | [4 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/733a9ff55bf7d7b647e4bceaeaf6a4578336ce34) |
-| 2026-12-04 19:09 | [2456350](https://github.com/kiyotec/AVerseHub/tree/2456350) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/a41c32e8eb8d8e7abd048e10a9a25e857f800ed4) |
-| 2026-12-04 19:09 | [2396990](https://github.com/kiyotec/AVerseHub/tree/2396990) | — | Cập nhật | [1 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/346e46f9a263401126502d3b6a87d5a432eb2678) |
-| 2026-12-04 19:09 | [1631080](https://github.com/kiyotec/AVerseHub/tree/1631080) | — | Cập nhật | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/615a7824552591d6850854e1b7deacab30fe2a34) |
-| 2026-12-04 19:08 | [1370050](https://github.com/kiyotec/AVerseHub/tree/1370050) | — | Cập nhật | [2 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/1d168ca290002c43c69b624b97b6f9c19abe1bbc) |
-| 2026-12-04 18:41 | [4294670](https://github.com/kiyotec/AVerseHub/tree/4294670) | Aurora Protocol | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/2e60c0f4c30a687b2dfc1d83325f13b04829ead0) |
-| 2026-12-04 18:41 | [4045760](https://github.com/kiyotec/AVerseHub/tree/4045760) | Project: Home! | Cập nhật | [2 thêm, 2 sửa, 2 xóa](https://github.com/kiyotec/AVerseHub/commit/d83124942c4c32208906b0fba160b08409ff0448) |
-| 2026-12-04 18:41 | [3699850](https://github.com/kiyotec/AVerseHub/tree/3699850) | The Devil's Due | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/1719077e13fdd870f749ff67d8d6444ff4f8d592) |
-| 2026-12-04 18:41 | [3601810](https://github.com/kiyotec/AVerseHub/tree/3601810) | Clear the Snow | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/3480fe5d4ceab0e0217d96a8077b929a6c66b41a) |
-| 2026-12-04 18:40 | [3300570](https://github.com/kiyotec/AVerseHub/tree/3300570) | Till the End | Cập nhật | [1 thêm, 2 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/d2cec25a0b7b1a096b03fd68508f22bafe76f971) |
-| 2026-12-04 18:14 | [619880](https://github.com/kiyotec/AVerseHub/tree/619880) | ATOMEGA | Cập nhật | [3 thêm, 3 sửa, 1 xóa](https://github.com/kiyotec/AVerseHub/commit/d726eb1202ebecc3e66eba4017d6624202cc08e3) |
-| 2026-12-04 11:12 | [4514420](https://github.com/kiyotec/AVerseHub/tree/4514420) | NODE: PROTOCOL | Thêm mới | [5 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/d101143478fadeccb37370dba58ba1a451fa2b62) |
-| 2026-12-04 11:12 | [3995900](https://github.com/kiyotec/AVerseHub/tree/3995900) | Pro League Golf Simulator | Thêm mới | [6 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a2098b31508636b062d4c498cf7785aa323346e6) |
-| 2026-12-04 11:11 | [4917140](https://github.com/kiyotec/AVerseHub/tree/4917140) | Hentai Academy: Echo Protocol | Thêm mới | [4 thêm, 0 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a760556ee93d3a0a3f9c3ae1edb5173587edd58e) |
+| 2026-12-05 22:13 | [1022130](https://github.com/kiyotec/AVerseHub/tree/1022130) | CLASH! - Battle Arena | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/24ee3e6a16832ec968ebdaf9330475a54ce961eb) |
+| 2026-12-05 22:13 | [1021940](https://github.com/kiyotec/AVerseHub/tree/1021940) | Space Warfare | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/5f5e63d51748e5a903ad0486107e9d5a541e7955) |
+| 2026-12-05 22:13 | [1021850](https://github.com/kiyotec/AVerseHub/tree/1021850) | Blood Memery | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/4c1880fe8474529a5815c74cb0874284544232e2) |
+| 2026-12-05 22:13 | [1021820](https://github.com/kiyotec/AVerseHub/tree/1021820) | Dumb test: Check your teammates | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/2eb834c1d85ccd75dd556528c8fa307c451c381d) |
+| 2026-12-05 22:12 | [1021800](https://github.com/kiyotec/AVerseHub/tree/1021800) | 妙连千军 Million Dungeon | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/5172584dc084a4e00f1798c4ddab0d7f6809a9e1) |
+| 2026-12-05 22:12 | [1021780](https://github.com/kiyotec/AVerseHub/tree/1021780) | The Region | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/35f280b34815c2689ddebb23bd653cb16352d2aa) |
+| 2026-12-05 22:12 | [1021730](https://github.com/kiyotec/AVerseHub/tree/1021730) | 赫炎的印加诺克 Fullvoice ReBORN Trial version | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/7ee3ef191fe0fee8ef2b69269adc20d0f7eca835) |
+| 2026-12-05 22:12 | [1021640](https://github.com/kiyotec/AVerseHub/tree/1021640) | Fold | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/244dea3e7ea2d07c39475ab5c601867c68ebac49) |
+| 2026-12-05 22:12 | [1021370](https://github.com/kiyotec/AVerseHub/tree/1021370) | Slave RPG | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/4621b3446f25acdf7b012554aa76e103dc9f40fe) |
+| 2026-12-05 22:11 | [1021260](https://github.com/kiyotec/AVerseHub/tree/1021260) | Chocolate makes you happy: St.Patrick's Day | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/b2abbc133939168c263c960f11818fc91e6bce63) |
+| 2026-12-05 22:11 | [1021250](https://github.com/kiyotec/AVerseHub/tree/1021250) | Welcome To... Chichester 2 : VNMaker Version | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/3587577135112f9c5a1cf95e8b5cd8ed6dcb1a49) |
+| 2026-12-05 22:11 | [102200](https://github.com/kiyotec/AVerseHub/tree/102200) | Runespell: Overture | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/35c32be378cc6c7cbdb2a3bae180622eb9350102) |
+| 2026-12-05 22:11 | [10220](https://github.com/kiyotec/AVerseHub/tree/10220) | Postal 3 | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a812e42e63aea8177a4d5e2c28bed953af97a99b) |
+| 2026-12-05 22:11 | [1021120](https://github.com/kiyotec/AVerseHub/tree/1021120) | PraeBot | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/9f942e09f648242ca2ae8e644f496763223097e2) |
+| 2026-12-05 22:11 | [1020930](https://github.com/kiyotec/AVerseHub/tree/1020930) | 在末日前夕等待放晴 | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/603b92ab3722d1f018d111ebdb4d8c05454e740f) |
 
 <!-- hubcap-updates:end -->
