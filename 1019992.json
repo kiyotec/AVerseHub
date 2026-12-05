@@ -1,31 +1,11 @@
 {
-    "appid": 1019992,
-    "name": "DYNASTY WARRIORS 9: Additional Weapon \"Iron Flute\" / 追加武器「鉄笛」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:59",
-    "change_number": 26201212,
-    "depot": {
-        "1019992": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "7124423404804439736",
-                    "size": "5366160",
-                    "download": "5174800"
-                }
-            },
-            "dlcappid": "1019992",
-            "decryptionkey": "ab543be4da40040c398b2870c79ba30a1a6c60c9fd30ce81895f8a86e1a66fdd"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3690326",
-                "timeupdated": "1553827945"
-            }
+  "depot": {
+    "1019992": {
+      "manifests": {
+        "public": {
+          "gid": "7124423404804439736"
         }
+      }
     }
+  }
 }
