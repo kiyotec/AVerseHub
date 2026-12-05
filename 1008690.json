@@ -1,30 +1,11 @@
 {
-    "appid": 1008690,
-    "name": "Lost Daughter",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-29 14:14:05",
-    "change_number": 29810018,
-    "depot": {
-        "1008691": {
-            "config": {
-                "osarch": "64"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "2127101679444587516",
-                    "size": "6199037944",
-                    "download": "1490575856"
-                }
-            },
-            "decryptionkey": "bbf7c7135f0dab142a30ccec9c96e2503a32888630b2ede6a4bb5bff5ce56e4a"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3908412",
-                "timeupdated": "1560280542"
-            }
+  "depot": {
+    "1008691": {
+      "manifests": {
+        "public": {
+          "gid": "2127101679444587516"
         }
+      }
     }
+  }
 }
