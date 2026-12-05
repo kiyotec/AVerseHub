@@ -1,28 +1,11 @@
 {
-    "appid": 10130,
-    "name": "TimeShift",
-    "type": "Game",
-    "schinese_name": "时空飞梭",
-    "isfreeapp": 0,
-    "update_time": "2025-07-01 14:07:47",
-    "change_number": 29842983,
-    "depot": {
-        "10131": {
-            "systemdefined": "1",
-            "manifests": {
-                "public": {
-                    "gid": "9163237585984972139",
-                    "size": "3493153008",
-                    "download": "0"
-                }
-            },
-            "decryptionkey": "507c6110c58879eb65845e99402af13ae037cd77a9fd60b400106b53df732a88"
-        },
-        "overridescddb": "1",
-        "branches": {
-            "public": {
-                "buildid": "252007"
-            }
+  "depot": {
+    "10131": {
+      "manifests": {
+        "public": {
+          "gid": "9163237585984972139"
         }
+      }
     }
+  }
 }
