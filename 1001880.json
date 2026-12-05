@@ -1,31 +1,11 @@
 {
-    "appid": 1001880,
-    "name": "aMAZE Valentine",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-25 02:12:11",
-    "change_number": 29732909,
-    "depot": {
-        "1001881": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "4243136115272038374",
-                    "size": "78301287",
-                    "download": "75942864"
-                }
-            },
-            "decryptionkey": "6d2a3ca283a556e2718b23d2b5cc4198049182677b784cfb5bc03c79bab74c10"
-        },
-        "baselanguages": "english",
-        "branches": {
-            "public": {
-                "buildid": "13491463",
-                "timeupdated": "1708279906"
-            }
+  "depot": {
+    "1001881": {
+      "manifests": {
+        "public": {
+          "gid": "4243136115272038374"
         }
+      }
     }
+  }
 }
