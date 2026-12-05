@@ -1,31 +1,11 @@
 {
-    "appid": 1019994,
-    "name": "DYNASTY WARRIORS 9: Additional Weapon \"Bow & Rod\" / 追加武器「鞭箭弓」",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 13:40:59",
-    "change_number": 26201212,
-    "depot": {
-        "1019994": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "1054678896879414598",
-                    "size": "14340212",
-                    "download": "14192416"
-                }
-            },
-            "dlcappid": "1019994",
-            "decryptionkey": "d1ba283f99d35ded7684e6e8b9411335ca206eb7a10a62492976f396073d28ae"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3690575",
-                "timeupdated": "1553836591"
-            }
+  "depot": {
+    "1019994": {
+      "manifests": {
+        "public": {
+          "gid": "1054678896879414598"
         }
+      }
     }
+  }
 }
