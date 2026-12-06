@@ -1,29 +1,11 @@
 {
-    "appid": 1028440,
-    "name": "Arrow Tourney",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-16 13:32:47",
-    "change_number": 30089127,
-    "depot": {
-        "hasdepotsindlc": "0",
-        "1028441": {
-            "manifests": {
-                "public": {
-                    "gid": "8113165654026598259",
-                    "size": "196850946",
-                    "download": "135664832"
-                }
-            },
-            "decryptionkey": "696e43a4c22fe7b1e2b9dfa5856d486b5b79bbc126dfd4c1cadd91276e153b95"
-        },
-        "baselanguages": "english",
-        "branches": {
-            "public": {
-                "buildid": "4166464",
-                "timeupdated": "1567606827"
-            }
+  "depot": {
+    "1028441": {
+      "manifests": {
+        "public": {
+          "gid": "8113165654026598259"
         }
+      }
     }
+  }
 }
