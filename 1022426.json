@@ -1,28 +1,11 @@
 {
-    "appid": 1022426,
-    "name": "DFF NT: Arc Sword, Tidus's 4th Weapon",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:05",
-    "change_number": 26201212,
-    "depot": {
-        "1022426": {
-            "manifests": {
-                "public": {
-                    "gid": "167332931605519644",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022426",
-            "decryptionkey": "4ed397e1bbec5cd929206c4eafe8dde4d101ce7d2e8f8c8e259c65b0d24c70c7"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3507995",
-                "timeupdated": "1548672417"
-            }
+  "depot": {
+    "1022426": {
+      "manifests": {
+        "public": {
+          "gid": "167332931605519644"
         }
+      }
     }
+  }
 }
