@@ -1,28 +1,11 @@
 {
-    "appid": 1022447,
-    "name": "DFF NT: Kefka Palazzo Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:11",
-    "change_number": 26201212,
-    "depot": {
-        "1022447": {
-            "manifests": {
-                "public": {
-                    "gid": "2506822524103693721",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022447",
-            "decryptionkey": "b36879658111ccd42e7aa8b5ea3371f1d5f965cb6a8dcff03863d1926375a351"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508029",
-                "timeupdated": "1548672157"
-            }
+  "depot": {
+    "1022447": {
+      "manifests": {
+        "public": {
+          "gid": "2506822524103693721"
         }
+      }
     }
+  }
 }
