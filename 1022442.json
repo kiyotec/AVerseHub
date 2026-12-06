@@ -1,28 +1,11 @@
 {
-    "appid": 1022442,
-    "name": "DFF NT: Kain Highwind Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:10",
-    "change_number": 26201212,
-    "depot": {
-        "1022442": {
-            "manifests": {
-                "public": {
-                    "gid": "9064263943941084313",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022442",
-            "decryptionkey": "59929ef44bbceac94db18ba8d1421fe3dde75cc72044003b0991bab257d4c247"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508022",
-                "timeupdated": "1548672203"
-            }
+  "depot": {
+    "1022442": {
+      "manifests": {
+        "public": {
+          "gid": "9064263943941084313"
         }
+      }
     }
+  }
 }
