@@ -1,53 +1,32 @@
 {
-    "appid": 1088090,
-    "name": "Day of Dragons",
-    "type": "Game",
-    "schinese_name": "龙之日",
-    "isfreeapp": 0,
-    "update_time": "2025-07-16 00:40:19",
-    "change_number": 30078870,
-    "depot": {
-        "228989": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "228990": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "229005": {
-            "config": {
-                "oslist": "windows"
-            },
-            "depotfromapp": "228980",
-            "sharedinstall": "1"
-        },
-        "1088091": {
-            "config": {
-                "oslist": "windows",
-                "osarch": "64"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "1083863598982925093",
-                    "size": "26152038143",
-                    "download": "17951097120"
-                }
-            },
-            "decryptionkey": "c8fded390dd82352109202f64e473964be4b799640bee5ede0a10751dbb49267"
-        },
-        "branches": {
-            "public": {
-                "buildid": "18391253",
-                "timeupdated": "1746719900"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "228989": {
+      "manifests": {
+        "public": {
+          "gid": "5753583882400741046"
+        }
+      }
+    },
+    "228990": {
+      "manifests": {
+        "public": {
+          "gid": "1829726630299308803"
+        }
+      }
+    },
+    "229005": {
+      "manifests": {
+        "public": {
+          "gid": "7992454656023763365"
+        }
+      }
+    },
+    "1088091": {
+      "manifests": {
+        "public": {
+          "gid": "498729683644656968"
+        }
+      }
     }
+  }
 }
