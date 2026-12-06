@@ -1,28 +1,11 @@
 {
-    "appid": 1022464,
-    "name": "DFF NT: Tidus Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:14",
-    "change_number": 26201212,
-    "depot": {
-        "1022464": {
-            "manifests": {
-                "public": {
-                    "gid": "7382931278316217421",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022464",
-            "decryptionkey": "ae7be3d303b8235bb7b66ee6ee002cd53c0be7dcfe8f18f16132d2da093eded6"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508037",
-                "timeupdated": "1548672086"
-            }
+  "depot": {
+    "1022464": {
+      "manifests": {
+        "public": {
+          "gid": "7382931278316217421"
         }
+      }
     }
+  }
 }
