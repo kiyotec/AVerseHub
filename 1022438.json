@@ -1,28 +1,11 @@
 {
-    "appid": 1022438,
-    "name": "DFF NT: Emperor Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:09",
-    "change_number": 26201212,
-    "depot": {
-        "1022438": {
-            "manifests": {
-                "public": {
-                    "gid": "4432301706635542612",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022438",
-            "decryptionkey": "de4fe21ae82f450b2b530b31d007ac17f4ad42e3d57724a1c3c5e964b1aa2d97"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508017",
-                "timeupdated": "1548672248"
-            }
+  "depot": {
+    "1022438": {
+      "manifests": {
+        "public": {
+          "gid": "4432301706635542612"
         }
+      }
     }
+  }
 }
