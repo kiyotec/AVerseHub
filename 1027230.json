@@ -1,27 +1,11 @@
 {
-    "appid": 1027230,
-    "name": "Woman's body: For adults",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-09 23:22:59",
-    "change_number": 29466042,
-    "depot": {
-        "1027231": {
-            "manifests": {
-                "public": {
-                    "gid": "6949963446432261654",
-                    "size": "38726071",
-                    "download": "11834736"
-                }
-            },
-            "decryptionkey": "9b6c68ff2c687fed89b163c331e727641e3082b1038bd2212a716d42d417d323"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3524913",
-                "timeupdated": "1549060716"
-            }
+  "depot": {
+    "1027231": {
+      "manifests": {
+        "public": {
+          "gid": "6949963446432261654"
         }
+      }
     }
+  }
 }
