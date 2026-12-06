@@ -1,28 +1,11 @@
 {
-    "appid": 1022428,
-    "name": "DFF NT: Laevateinn, Shantotto's 4th Weapon",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:06",
-    "change_number": 26201212,
-    "depot": {
-        "1022428": {
-            "manifests": {
-                "public": {
-                    "gid": "4223167484264791397",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022428",
-            "decryptionkey": "07433bda7eb414c814ae3df8de68e9a5d6edc6f3d78888252250198e4c299111"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3507998",
-                "timeupdated": "1548672394"
-            }
+  "depot": {
+    "1022428": {
+      "manifests": {
+        "public": {
+          "gid": "4223167484264791397"
         }
+      }
     }
+  }
 }
