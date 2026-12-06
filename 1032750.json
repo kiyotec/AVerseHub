@@ -1,31 +1,11 @@
 {
-    "appid": 1032750,
-    "name": "Zombie Shooter: Ares Virus",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-15 19:15:30",
-    "change_number": 29573563,
-    "depot": {
-        "hasdepotsindlc": "1",
-        "1032751": {
-            "config": {
-                "language": ""
-            },
-            "manifests": {
-                "public": {
-                    "gid": "8858781642825271182",
-                    "size": "378683082",
-                    "download": "82856272"
-                }
-            },
-            "decryptionkey": "443deba25887ed7120c239d03644d59b47ea981fdd633d8be0f6c49b57ee6cb8"
-        },
-        "branches": {
-            "public": {
-                "buildid": "7989024",
-                "timeupdated": "1641632404"
-            }
+  "depot": {
+    "1032751": {
+      "manifests": {
+        "public": {
+          "gid": "8858781642825271182"
         }
+      }
     }
+  }
 }
