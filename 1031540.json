@@ -1,31 +1,11 @@
 {
-    "appid": 1031540,
-    "name": "aMAZE Lunar",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-12 00:11:16",
-    "change_number": 30021129,
-    "depot": {
-        "1031541": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "4359568468554175639",
-                    "size": "92411506",
-                    "download": "90308224"
-                }
-            },
-            "decryptionkey": "bf57676bcef9ef8cb51d4aefcdab8cb5befe1ae66863445b9a3acadd3cfe29b1"
-        },
-        "baselanguages": "english",
-        "branches": {
-            "public": {
-                "buildid": "13491413",
-                "timeupdated": "1708278961"
-            }
+  "depot": {
+    "1031541": {
+      "manifests": {
+        "public": {
+          "gid": "4359568468554175639"
         }
+      }
     }
+  }
 }
