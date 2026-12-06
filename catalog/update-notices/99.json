@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-05","checkedAt":"2026-12-05T15:13:55.185Z","exhausted":true},"games":{"999550":{"revision":"e21af85323aad07316830066eb679246cf9376b0","buildId":"11135964","depots":{"999550":"2883901631837280533"},"fingerprint":"fd194d30ab391da621fa271a1a6a44fbe78d0b1d239abd3198dfb089f6e24b50","name":"AppID 999550","checkedAt":"2026-12-04T12:08:35.511Z"}}}
+{"schema":1,"quota":{"day":"2026-12-06","checkedAt":"2026-12-06T15:14:59.695Z","exhausted":false},"games":{}}
