@@ -1,28 +1,11 @@
 {
-    "appid": 1022412,
-    "name": "DFF NT: Destructive Tentacles, Cloud of Darkness's 4th Weapon Set",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:00",
-    "change_number": 26201212,
-    "depot": {
-        "1022412": {
-            "manifests": {
-                "public": {
-                    "gid": "4264379262713442734",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022412",
-            "decryptionkey": "4946e4b33ba539e3b01866ce3306481ae7150d2cc2e9af57772d0d46b1d450ed"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3507978",
-                "timeupdated": "1548672581"
-            }
+  "depot": {
+    "1022412": {
+      "manifests": {
+        "public": {
+          "gid": "4264379262713442734"
         }
+      }
     }
+  }
 }
