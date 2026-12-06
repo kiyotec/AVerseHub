@@ -1,28 +1,11 @@
 {
-    "appid": 1022392,
-    "name": "DFF NT: Yuna Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:09:57",
-    "change_number": 26201212,
-    "depot": {
-        "1022392": {
-            "manifests": {
-                "public": {
-                    "gid": "1232568674867502107",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022392",
-            "decryptionkey": "1acba40e07edff86b6e0fbdcc765892aafa73f33a8c8b9483cb97c55434422a9"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508050",
-                "timeupdated": "1548672838"
-            }
+  "depot": {
+    "1022392": {
+      "manifests": {
+        "public": {
+          "gid": "1232568674867502107"
         }
+      }
     }
+  }
 }
