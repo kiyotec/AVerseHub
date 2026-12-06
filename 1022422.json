@@ -1,28 +1,11 @@
 {
-    "appid": 1022422,
-    "name": "DFF NT: Hyperion, Squall Leonhart's 4th Weapon",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:04",
-    "change_number": 26201212,
-    "depot": {
-        "1022422": {
-            "manifests": {
-                "public": {
-                    "gid": "1385208596968585328",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022422",
-            "decryptionkey": "77f00f1a016a9fdc72b71fa329af4548fafbcc2189f998d818c8e7bd390ddab1"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3507989",
-                "timeupdated": "1548672460"
-            }
+  "depot": {
+    "1022422": {
+      "manifests": {
+        "public": {
+          "gid": "1385208596968585328"
         }
+      }
     }
+  }
 }
