@@ -1,28 +1,11 @@
 {
-    "appid": 102850,
-    "name": "WARP",
-    "type": "Game",
-    "schinese_name": "外星人越狱记",
-    "isfreeapp": 0,
-    "update_time": "2025-06-20 06:13:50",
-    "change_number": 29657532,
-    "depot": {
-        "102851": {
-            "systemdefined": "1",
-            "manifests": {
-                "public": {
-                    "gid": "6304274431493004062",
-                    "size": "2179648907",
-                    "download": "0"
-                }
-            },
-            "decryptionkey": "005f4f1daf0304c7962779cf854f75c1decda386917099b70b1d21f2c8b94ddc"
-        },
-        "overridescddb": "1",
-        "branches": {
-            "public": {
-                "buildid": "25826"
-            }
+  "depot": {
+    "102851": {
+      "manifests": {
+        "public": {
+          "gid": "6304274431493004062"
         }
+      }
     }
+  }
 }
