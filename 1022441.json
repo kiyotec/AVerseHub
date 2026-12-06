@@ -1,28 +1,11 @@
 {
-    "appid": 1022441,
-    "name": "DFF NT: Cecil Harvey Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:10",
-    "change_number": 26201212,
-    "depot": {
-        "1022441": {
-            "manifests": {
-                "public": {
-                    "gid": "4628636613261354915",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022441",
-            "decryptionkey": "a4ac604b2f02ed355a1c50dc164ac34c86402c411f8ed4684ca8f2e985174947"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508021",
-                "timeupdated": "1548672214"
-            }
+  "depot": {
+    "1022441": {
+      "manifests": {
+        "public": {
+          "gid": "4628636613261354915"
         }
+      }
     }
+  }
 }
