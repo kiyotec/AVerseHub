@@ -1,15 +1,15 @@
 "depots"
 {
-    "1023741"
-    {
-        "DecryptionKey" "080d958a5c49374cd18c8d02ed6afd38caf19d49121f1bbf944ab419ad82df5d"
-    }
-    "1023742"
-    {
-        "DecryptionKey" "aaa9cec36338415d6ec7ef36c92b79edb9c72e9edee55455be99676ea4bebfd7"
-    }
-    "1023743"
-    {
-        "DecryptionKey" "63b6125ebc9513d21425138edc6ad669720c7aa94cb7596bdc92ef11b339c3ca"
-    }
+	"1023741"
+	{
+		"DecryptionKey"	"080d958a5c49374cd18c8d02ed6afd38caf19d49121f1bbf944ab419ad82df5d"
+	}
+	"1023742"
+	{
+		"DecryptionKey"	"aaa9cec36338415d6ec7ef36c92b79edb9c72e9edee55455be99676ea4bebfd7"
+	}
+	"1023743"
+	{
+		"DecryptionKey"	"63b6125ebc9513d21425138edc6ad669720c7aa94cb7596bdc92ef11b339c3ca"
+	}
 }
