@@ -1,28 +1,11 @@
 {
-    "appid": 1022448,
-    "name": "DFF NT: Cloud Strife Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:12",
-    "change_number": 26201212,
-    "depot": {
-        "1022448": {
-            "manifests": {
-                "public": {
-                    "gid": "5171618539767931798",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1022448",
-            "decryptionkey": "6153973cb229e22bf55669b1d742c28c77f26ea7833d52b91ffff929644c8183"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3508030",
-                "timeupdated": "1548672146"
-            }
+  "depot": {
+    "1022448": {
+      "manifests": {
+        "public": {
+          "gid": "5171618539767931798"
         }
+      }
     }
+  }
 }
