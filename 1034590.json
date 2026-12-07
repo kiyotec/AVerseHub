@@ -1,32 +1,11 @@
 {
-    "appid": 1034590,
-    "name": "What The Duck",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-22 10:18:19",
-    "change_number": 30182853,
-    "depot": {
-        "hasdepotsindlc": "1",
-        "1034591": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "8002231805287479040",
-                    "size": "7104728114",
-                    "download": "2774531232"
-                }
-            },
-            "decryptionkey": "eb2a5034e6f5210c7758666dc8257c490572fc0df626bad3b7c9e7ddffa497f4"
-        },
-        "branches": {
-            "public": {
-                "buildid": "12874078",
-                "timeupdated": "1701955651"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1034591": {
+      "manifests": {
+        "public": {
+          "gid": "8002231805287479040"
+        }
+      }
     }
+  }
 }
