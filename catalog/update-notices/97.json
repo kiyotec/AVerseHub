@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-06","checkedAt":"2026-12-06T15:14:59.695Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-07","checkedAt":"2026-12-07T17:51:07.531Z","exhausted":false},"games":{"970620":{"revision":"808c25deae04bc660dd4b4c1c19108d432a7d738","buildId":"3246949","depots":{"970621":"774056796753007096"},"fingerprint":"08918cb2717e0b2b4f10fe103bd3d12879b70455c0102dbb5874110f7e08a622","name":"Castle Rencounter","checkedAt":"2026-12-07T17:06:03.998Z"}}}
