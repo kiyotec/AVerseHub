@@ -1,28 +1,11 @@
 {
-    "appid": 1046322,
-    "name": "DFF NT: Additional Chat Messages for Terra Branford",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:28",
-    "change_number": 22534048,
-    "depot": {
-        "1046322": {
-            "dlcappid": "1046322",
-            "manifests": {
-                "public": {
-                    "gid": "7045097644632257365",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "decryptionkey": "703b1a5749b01eb3ccb2144ffaf81a122f6fa35ccd44a86c12c82a2706e6cead"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3623931",
-                "timeupdated": "1551944330"
-            }
+  "depot": {
+    "1046322": {
+      "manifests": {
+        "public": {
+          "gid": "7045097644632257365"
         }
+      }
     }
+  }
 }
