@@ -1,27 +1,11 @@
 {
-    "appid": 1033880,
-    "name": "Press F to pay respects",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-22 19:41:59",
-    "change_number": 30192298,
-    "depot": {
-        "1033881": {
-            "manifests": {
-                "public": {
-                    "gid": "1579676483113946041",
-                    "size": "98636884",
-                    "download": "28883776"
-                }
-            },
-            "decryptionkey": "d4ca4f9827be387049fd2c8692a6ed19c6fd561b62ae695271004a553d7a1b49"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3588400",
-                "timeupdated": "1550927123"
-            }
+  "depot": {
+    "1033881": {
+      "manifests": {
+        "public": {
+          "gid": "1579676483113946041"
         }
+      }
     }
+  }
 }
