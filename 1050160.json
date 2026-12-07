@@ -1,33 +1,11 @@
 {
-    "appid": 1050160,
-    "name": "Sacrifice Your Friends",
-    "type": "Game",
-    "schinese_name": "克苏鲁派对",
-    "isfreeapp": 0,
-    "update_time": "2025-06-17 14:36:15",
-    "change_number": 29602084,
-    "depot": {
-        "baselanguages": "english,french",
-        "1050161": {
-            "config": {
-                "oslist": "windows"
-            },
-            "manifests": {
-                "public": {
-                    "gid": "6546298135058340341",
-                    "size": "4586683110",
-                    "download": "1349075056"
-                }
-            },
-            "decryptionkey": "d15bc11e6b31c14446d63d7dd555ec40bce272d774af7dd0a21beccc1951a6a2"
-        },
-        "1050162": {},
-        "branches": {
-            "public": {
-                "buildid": "11351211",
-                "timeupdated": "1685461861"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1050161": {
+      "manifests": {
+        "public": {
+          "gid": "6546298135058340341"
+        }
+      }
     }
+  }
 }
