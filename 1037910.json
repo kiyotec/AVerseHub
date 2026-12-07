@@ -1,59 +1,25 @@
 {
-    "appid": 1037910,
-    "name": "Paw Paw Paw",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-14 21:22:51",
-    "change_number": 29565491,
-    "depot": {
-        "1037911": {
-            "config": {
-                "oslist": "windows",
-                "language": ""
-            },
-            "manifests": {
-                "public": {
-                    "gid": "9124180629081587467",
-                    "size": "1176437185",
-                    "download": "226798448"
-                }
-            },
-            "decryptionkey": "e1438ac99cf86d20b8b24b0e281cb91cddbb9f1be1557d167f68ba8ac370f6a3"
-        },
-        "1037912": {
-            "config": {
-                "oslist": "macos",
-                "language": ""
-            },
-            "manifests": {
-                "public": {
-                    "gid": "3870512981109726569",
-                    "size": "1192013541",
-                    "download": "229396864"
-                }
-            },
-            "decryptionkey": "d8ba050d3d869be57d39932abe2125b990cc8539208c8ec618500738ec097487"
-        },
-        "1037913": {
-            "config": {
-                "oslist": "linux",
-                "language": ""
-            },
-            "manifests": {
-                "public": {
-                    "gid": "7089891289837413782",
-                    "size": "1181035962",
-                    "download": "228028560"
-                }
-            },
-            "decryptionkey": "0d6a588d9016e79f6315347af8371229a3723e2c835b7a9be2e829ad712957b4"
-        },
-        "branches": {
-            "public": {
-                "buildid": "6797169",
-                "timeupdated": "1622608476"
-            }
+  "depot": {
+    "1037911": {
+      "manifests": {
+        "public": {
+          "gid": "9124180629081587467"
         }
+      }
+    },
+    "1037912": {
+      "manifests": {
+        "public": {
+          "gid": "3870512981109726569"
+        }
+      }
+    },
+    "1037913": {
+      "manifests": {
+        "public": {
+          "gid": "7089891289837413782"
+        }
+      }
     }
+  }
 }
