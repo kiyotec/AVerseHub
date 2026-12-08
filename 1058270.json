@@ -1,41 +1,11 @@
 {
-    "appid": 1058270,
-    "name": "客栈传说",
-    "type": "Game",
-    "schinese_name": "客栈传说",
-    "isfreeapp": 0,
-    "update_time": "2025-06-02 23:03:21",
-    "change_number": 29319747,
-    "depot": {
-        "1058271": {
-            "config": {
-                "oslist": "windows",
-                "osarch": "64",
-                "language": ""
-            },
-            "manifests": {
-                "public": {
-                    "gid": "3928079768123125387",
-                    "size": "1011883927",
-                    "download": "147533728"
-                },
-                "test": {
-                    "gid": "3928079768123125387",
-                    "size": "1011883927",
-                    "download": "147533728"
-                }
-            },
-            "decryptionkey": "42708362915e26ad4bd08e6b7a009f8e3a1b12c46dae354c832b34da01443865"
-        },
-        "branches": {
-            "public": {
-                "buildid": "12626707",
-                "timeupdated": "1699245405"
-            },
-            "test": {
-                "buildid": "12626707",
-                "timeupdated": "1699245438"
-            }
+  "depot": {
+    "1058271": {
+      "manifests": {
+        "public": {
+          "gid": "3928079768123125387"
         }
+      }
     }
+  }
 }
