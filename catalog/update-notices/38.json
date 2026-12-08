@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-07","checkedAt":"2026-12-07T17:51:07.531Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-08","checkedAt":"2026-12-08T17:10:05.542Z","exhausted":false},"games":{"386800":{"revision":"c5d3cb47083e28274d9b342f81605b24dcd480bd","buildId":"933206","depots":{"386801":"8698316525010777487","386802":"8784857106098690539","386803":"3128887631194343245"},"fingerprint":"0229bc345dc4ad4bdfa7e77a340eccea4d3bc3b6ef6fc1d35cf436c0d7da7abb","name":"Street Fighter V Beta","checkedAt":"2026-12-08T16:49:03.136Z"}}}

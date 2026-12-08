@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-07","checkedAt":"2026-12-07T17:51:07.531Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-08","checkedAt":"2026-12-08T17:10:05.542Z","exhausted":false},"games":{"752780":{"revision":"8b98424f688a741af7c12c6e5d9d110b5f2db574","buildId":"2950624","depots":{"752781":"3272197313853308360"},"fingerprint":"5e4833883692302eb634db6537281616e561df3b96c34432666d448849fc0c40","name":"W4RR-i/o-RS","checkedAt":"2026-12-08T16:49:43.285Z"}}}
