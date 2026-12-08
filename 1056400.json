@@ -1,28 +1,11 @@
 {
-    "appid": 1056400,
-    "name": "DFF NT: Zenos yae Galvus Starter Pack",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:10:30",
-    "change_number": 26201212,
-    "depot": {
-        "1056400": {
-            "manifests": {
-                "public": {
-                    "gid": "1281651142937827128",
-                    "size": "0",
-                    "download": "0"
-                }
-            },
-            "dlcappid": "1056400",
-            "decryptionkey": "8d38abdf1909ef64dcb35080cf81821f3cb99c274e883f0dc5e2b5470858bd1f"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3676193",
-                "timeupdated": "1553481433"
-            }
+  "depot": {
+    "1056400": {
+      "manifests": {
+        "public": {
+          "gid": "1281651142937827128"
         }
+      }
     }
+  }
 }
