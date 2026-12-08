@@ -1,27 +1,11 @@
 {
-    "appid": 1052530,
-    "name": "Kingdom Come: Deliverance – OST Atmospheres & Additionals",
-    "type": "Music",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-13 20:40:44",
-    "change_number": 27577909,
-    "depot": {
-        "1052530": {
-            "manifests": {
-                "public": {
-                    "gid": "7487824958724457344",
-                    "size": "362080673",
-                    "download": "362576304"
-                }
-            },
-            "decryptionkey": "74ae39f6b741fc66e33370eef78691a0c125e76f50b6798680f8e4c81e4825b1"
-        },
-        "branches": {
-            "public": {
-                "buildid": "4615975",
-                "timeupdated": "1580226416"
-            }
+  "depot": {
+    "1052530": {
+      "manifests": {
+        "public": {
+          "gid": "7487824958724457344"
         }
+      }
     }
+  }
 }
