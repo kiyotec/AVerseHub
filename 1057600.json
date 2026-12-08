@@ -1,28 +1,11 @@
 {
-    "appid": 1057600,
-    "name": "Booze Masters: Freezing Moonshine",
-    "type": "Game",
-    "schinese_name": "私酿大师",
-    "isfreeapp": 0,
-    "update_time": "2025-05-24 01:28:05",
-    "change_number": 29147455,
-    "depot": {
-        "1057603": {
-            "manifests": {
-                "public": {
-                    "gid": "255447621357303595",
-                    "size": "13138792314",
-                    "download": "5618322784"
-                }
-            },
-            "decryptionkey": "9e89203161c9ae410db15abb1e6373668f2d966c4fbf0a1bc567c0ff78744d24"
-        },
-        "branches": {
-            "public": {
-                "buildid": "13311224",
-                "timeupdated": "1706722717"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1057603": {
+      "manifests": {
+        "public": {
+          "gid": "255447621357303595"
+        }
+      }
     }
+  }
 }
