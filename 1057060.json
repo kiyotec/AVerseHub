@@ -1,29 +1,11 @@
 {
-    "appid": 1057060,
-    "name": "Graviteam Tactics: The Day of the Olifant",
-    "type": "DLC",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-23 14:51:23",
-    "change_number": 26997904,
-    "depot": {
-        "1057060": {
-            "manifests": {
-                "public": {
-                    "gid": "3715834929932295409",
-                    "size": "371631190",
-                    "download": "373230944"
-                }
-            },
-            "dlcappid": "1057060",
-            "decryptionkey": "89d52ee86a4532b622ff93507c4093d0476985e1f35479fe8fccd5a04ce5c57a"
-        },
-        "branches": {
-            "public": {
-                "buildid": "12363553",
-                "timeupdated": "1696873596"
-            }
-        },
-        "privatebranches": "1"
+  "depot": {
+    "1057060": {
+      "manifests": {
+        "public": {
+          "gid": "3715834929932295409"
+        }
+      }
     }
+  }
 }
