@@ -1,28 +1,11 @@
 {
-    "appid": 1057180,
-    "name": "Border Officer",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-07-08 16:44:33",
-    "change_number": 29952488,
-    "depot": {
-        "1057181": {
-            "manifests": {
-                "public": {
-                    "gid": "4406323770463905071",
-                    "size": "4486745019",
-                    "download": "1780546928"
-                }
-            },
-            "decryptionkey": "e8e53b29d71fa343af5fe185aa53f0f72df65e7996745dd4fdb7883d6247e51e"
-        },
-        "baselanguages": "english,german,french,spanish,schinese,tchinese,russian,portuguese,turkish,brazilian,latam",
-        "branches": {
-            "public": {
-                "buildid": "3965886",
-                "timeupdated": "1561759153"
-            }
+  "depot": {
+    "1057181": {
+      "manifests": {
+        "public": {
+          "gid": "4406323770463905071"
         }
+      }
     }
+  }
 }
