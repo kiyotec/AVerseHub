@@ -1,27 +1,11 @@
 {
-    "appid": 1053250,
-    "name": "TOK HARDCORE",
-    "type": "Game",
-    "schinese_name": "",
-    "isfreeapp": 0,
-    "update_time": "2025-06-07 08:44:56",
-    "change_number": 29422983,
-    "depot": {
-        "1053251": {
-            "manifests": {
-                "public": {
-                    "gid": "8902615034578213324",
-                    "size": "12596180",
-                    "download": "10928288"
-                }
-            },
-            "decryptionkey": "60a4d0368e6f3ccbaba1205ff5f0620d542071ca56f25ea89bc080c0a254294d"
-        },
-        "branches": {
-            "public": {
-                "buildid": "3801015",
-                "timeupdated": "1557238360"
-            }
+  "depot": {
+    "1053251": {
+      "manifests": {
+        "public": {
+          "gid": "8902615034578213324"
         }
+      }
     }
+  }
 }
