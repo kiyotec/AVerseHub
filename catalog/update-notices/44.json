@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-08","checkedAt":"2026-12-08T17:10:05.542Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-09","checkedAt":"2026-12-09T19:13:43.657Z","exhausted":false},"games":{"443050":{"revision":"50f319a4d1ec0a6fcea633d6e2624b07d5d56c60","buildId":"2328371","depots":{"1004":"7604377918839582995","443051":"5468976096493403536"},"fingerprint":"0c22bb45e968d7b6edeeaaa741894aa65dcd2e37400505972ba2f60c5889c108","name":"The Ship: Remasted Dedicated Server","checkedAt":"2026-12-09T19:02:33.073Z"}}}
