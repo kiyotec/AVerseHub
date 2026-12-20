@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-19","checkedAt":"2026-12-19T10:53:01.840Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-20","checkedAt":"2026-12-20T10:58:55.336Z","exhausted":false},"games":{"715980":{"revision":"3ee44fce18e087e6484352f69bd714bc71933603","buildId":"2159268","depots":{"715981":"7837150538126263112"},"fingerprint":"2ddc2da405ec47a92a82fa87c54519ef8f19565f718240d29d8a1ed813b48219","name":"Eared Hero","checkedAt":"2026-12-20T10:55:35.123Z"}}}
