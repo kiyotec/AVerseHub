@@ -1,1 +1,1 @@
-{"schema":1,"quota":{"day":"2026-12-20","checkedAt":"2026-12-20T10:58:55.336Z","exhausted":false},"games":{}}
+{"schema":1,"quota":{"day":"2026-12-21","checkedAt":"2026-12-21T13:07:44.598Z","exhausted":false},"games":{"743930":{"revision":"aa190a92ac8015f4110ba76f4a2310177ceee93a","buildId":"2402662","depots":{"743931":"6133514107367831590"},"fingerprint":"a744e3ced3a47824eb74433e45a977b35a68d497b91a08e1753d810f36cf737b","name":"ESports Club Editor","checkedAt":"2026-12-21T13:05:14.863Z"}}}
