@@ -6,6 +6,7 @@
 
 | Giờ Việt Nam | AppID | Tên game | Thao tác | File thay đổi |
 | --- | --- | --- | --- | --- |
+| 2026-12-22 19:46 | [1548940](https://github.com/kiyotec/AVerseHub/tree/1548940) | RUN: The world in-between | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/ebae13995577501e764ee263559be4c01d00529d) |
 | 2026-12-16 08:20 | [2219410](https://github.com/kiyotec/AVerseHub/tree/2219410) | Warlord | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/e4fb87c79541d7a996551bdae7e7681ec9b49ad2) |
 | 2026-12-09 00:09 | [1058350](https://github.com/kiyotec/AVerseHub/tree/1058350) | Nyasha Land of Elves | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/a85c46f501daae828f3895fd794a05a4b3407571) |
 | 2026-12-09 00:09 | [1058320](https://github.com/kiyotec/AVerseHub/tree/1058320) | Toki | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/04e7af6e53459a12317405219454ca94928123f0) |
@@ -20,6 +21,5 @@
 | 2026-12-09 00:08 | [1057580](https://github.com/kiyotec/AVerseHub/tree/1057580) | Shopkeeper: My First Supermarket | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/87db2c9be307640b195e9c649e8434c6e7232aa3) |
 | 2026-12-09 00:08 | [1057540](https://github.com/kiyotec/AVerseHub/tree/1057540) | Cthulhu Saves Christmas | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/74ae5560f9de4046309a53c230a853b48fbebfe3) |
 | 2026-12-09 00:07 | [1057180](https://github.com/kiyotec/AVerseHub/tree/1057180) | Border Officer | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/14cacf099cd8a2dd344b85c6d4da496513cd68f4) |
-| 2026-12-09 00:07 | [1057130](https://github.com/kiyotec/AVerseHub/tree/1057130) | Exogen VR Experience | Thêm mới | [0 thêm, 3 sửa, 0 xóa](https://github.com/kiyotec/AVerseHub/commit/628eceb57e61ba57e0799cc39a88a57ee0e8dbfb) |
 
 <!-- hubcap-updates:end -->
